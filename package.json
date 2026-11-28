@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "prebuild": "node scripts/normalize-product-images.mjs && node scripts/fix-pretos-velhos-images.mjs && node scripts/audit-catalog.mjs && node scripts/verify-recovered-features.cjs",
+    "prebuild": "node scripts/normalize-product-images.mjs && node scripts/fix-pretos-velhos-images.mjs && node scripts/audit-catalog.mjs && node scripts/audit-google-merchant.mjs && node scripts/verify-recovered-features.cjs",
     "build": "next build",
     "start": "next start",
     "typecheck": "tsc --noEmit",
@@ -13,8 +13,9 @@
     "qa:ui": "node scripts/qa-ui.cjs && node scripts/qa-i18n.cjs",
     "qa:analytics": "node scripts/qa-google-consent.cjs && node scripts/qa-analytics.cjs",
     "verify:recovered": "node scripts/verify-recovered-features.cjs",
-    "verify": "npm run typecheck && npm run audit:catalog && npm run verify:recovered && npm run build",
-    "lint": "next lint"
+    "verify": "npm run typecheck && npm run audit:catalog && npm run audit:merchant && npm run verify:recovered && npm run build",
+    "lint": "next lint",
+    "audit:merchant": "node scripts/audit-google-merchant.mjs"
   },
   "dependencies": {
     "lucide-react": "^0.468.0",
