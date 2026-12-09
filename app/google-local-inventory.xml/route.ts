@@ -17,7 +17,7 @@ export async function GET() {
   // Unknown quantities are conservatively marked limited, without inventing a count.
   // Prices inherit from the primary data source; no local price override is assumed.
   const items = getCatalogOffers()
-    .filter(({ product }) => product.id !== 'cachimbo')
+    .filter(({ product }) => product.id !== 'cachimbo' && product.price > 0)
     .map(({ product }) => {
       const stock = product.stock;
       const availability = !product.available || stock === 0

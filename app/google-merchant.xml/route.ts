@@ -228,7 +228,7 @@ export async function GET() {
   const items = getCatalogOffers()
     // Functional smoking pipes cannot be listed on Shopping (including free listings).
     // Keep the item in the store; this exclusion is specific to the Google data source.
-    .filter(({ product }) => product.id !== 'cachimbo')
+    .filter(({ product }) => product.id !== 'cachimbo' && product.price > 0)
     .map(({ product, groupId, size, color }) => {
       const hasSale = product.promotionalPrice != null && product.promotionalPrice < product.price;
       const effectivePrice = getEffectivePrice(product);

@@ -50,7 +50,7 @@ export default function ProductCard({ product, priority = false, listName = 'Col
   const startingPrice = product.variants?.length ? Math.min(...product.variants.map(v => v.price)) : null;
   const hasFinishes = Boolean(product.finishes?.length);
   const freeShipping = shouldOfferFreeShipping(startingPrice ?? price);
-  const imageAlt = english ? `${name} — ceramic piece available at Agô Trancoso` : productImageAlt(product);
+  const imageAlt = english ? `${name} — ${product.displayLabelEnglish ?? 'ceramic piece'} available at Agô Trancoso` : productImageAlt(product);
   const marketingItem = { item_id: product.id, item_name: product.name, price, quantity: 1, item_category: product.category };
 
   return (
@@ -73,7 +73,7 @@ export default function ProductCard({ product, priority = false, listName = 'Col
             <div className="price-row"><span className="old-price">{formatBRL(product.price)}</span><span className="current-price">{formatBRL(price)}</span></div>
           ) : <p className="current-price">{formatBRL(price)}</p>}
           <p className="mt-1.5 text-[0.68rem] font-semibold uppercase tracking-[0.08em] text-[#765e52]">
-            {english ? 'Handmade ceramic' : 'Cerâmica artesanal'}{freeShipping ? (english ? ' · Free shipping in Brazil' : ' · Frete grátis no Brasil') : ''}
+            {english ? (product.displayLabelEnglish ?? 'Handmade ceramic') : (product.displayLabel ?? 'Cerâmica artesanal')}{freeShipping ? (english ? ' · Free shipping in Brazil' : ' · Frete grátis no Brasil') : ''}
           </p>
         </div>
       </Link>

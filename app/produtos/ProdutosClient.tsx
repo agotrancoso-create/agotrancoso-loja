@@ -53,6 +53,7 @@ function productPrice(product: Product) {
 }
 
 function matchesBudget(product: Product, budget: BudgetFilter) {
+  if (product.displayOnly && !product.available && product.price <= 0) return !budget;
   if (!budget) return true;
   const price = productPrice(product);
   return budget === 'above-3000' ? price > 3000 : price <= Number(budget);

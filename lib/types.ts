@@ -13,6 +13,8 @@ export type Product = {
   available: boolean;
   stock?: number | null;
   displayOnly?: boolean;
+  displayLabel?: string;
+  displayLabelEnglish?: string;
   variants?: Array<{ name: string; heightCm: number; price: number; stock: number | null; dimensions: string; image?: string | null }>;
   finishes?: Array<{ id: string; name: string; color?: string; price: number | null; stock: number | null; image: string }>;
 

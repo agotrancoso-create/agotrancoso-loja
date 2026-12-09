@@ -222,14 +222,14 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
         description: product.description,
         image: images.map((image) => `${SITE_DOMAIN}${image}`),
         sku: product.id,
-        material: 'Cerâmica',
+        ...(product.displayLabel ? {} : { material: 'Cerâmica' }),
         ...pieceSchema(product.id),
         category: isIgrejinhaProduct ? 'Igrejinhas do Quadrado de Trancoso' : product.category,
         url: productUrl,
         mainEntityOfPage: productUrl,
         seller: { '@id': `${SITE_DOMAIN}#organization` },
         ...(additionalProperty.length ? { additionalProperty } : {}),
-        offers: product.variants?.length || product.finishes?.length ? {
+        ...(!consultation ? { offers: product.variants?.length || product.finishes?.length ? {
           '@type': 'AggregateOffer',
           priceCurrency: 'BRL',
           lowPrice: Math.min(...(product.variants?.map(v => v.price) ?? product.finishes?.map(v => v.price).filter((v): v is number => v !== null) ?? [price])).toFixed(2),
@@ -250,7 +250,7 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
             shippingDestination: { '@type': 'DefinedRegion', addressCountry: 'BR' },
             shippingRate: { '@type': 'MonetaryAmount', value: nationalShippingPrice.toFixed(2), currency: 'BRL' },
           },
-        },
+        }, } : {}),
       },
       {
         '@type': 'BreadcrumbList',
@@ -284,7 +284,7 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
 
           <div className="product-info-column">
             <div className="product-buybox">
-              <p className="eyebrow">{isIgrejinhaProduct ? t('Igrejinha de Trancoso · Cerâmica artesanal', 'Trancoso church · Ceramic piece') : t('Cerâmica artesanal', 'Ceramic piece')}</p>
+              <p className="eyebrow">{product.displayLabel ? (english ? (product.displayLabelEnglish ?? product.displayLabel) : product.displayLabel) : isIgrejinhaProduct ? t('Igrejinha de Trancoso · Cerâmica artesanal', 'Trancoso church · Ceramic piece') : t('Cerâmica artesanal', 'Ceramic piece')}</p>
               <h1 className="product-detail-title">{product.name}</h1>
 
               {consultation ? <p className="product-current-price">Preço sob consulta</p> : hasPromo ? (

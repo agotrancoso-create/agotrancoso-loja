@@ -87,7 +87,7 @@ function shippingTags(shipping: Awaited<ReturnType<typeof getGoogleMerchantInter
 }
 
 export async function GET() {
-  const offers = getCatalogOffers().filter(({ product }) => product.id !== 'cachimbo');
+  const offers = getCatalogOffers().filter(({ product }) => product.id !== 'cachimbo' && product.price > 0);
 
   const builtItems = await Promise.all(offers.map(async ({ product, groupId, size, color }) => {
     const shipping = await getGoogleMerchantInternationalShipping(product.id);
