@@ -18,8 +18,8 @@ function unmodifiedImageUrl(path: string): string {
 }
 
 // A curadoria afeta SOMENTE o feed da Meta. A galeria, os arquivos e a ordem do site
-// permanecem intactos. Uma foto só pode aparecer se pertencer à galeria dessa oferta.
-// Fotos futuras acrescentadas à galeria do site entram automaticamente ao final.
+// permanecem intactos. Duas capas JPEG aprovadas substituem imagens WebP no feed.
+// As fotos adicionais vêm da galeria da oferta; novas imagens entram ao final.
 const metaPhotoOrder: Record<string, readonly string[]> = {
   'igreja-quadrado-p': [
     '/produtos/igrejinha-luminaria-trancoso.jpg',
@@ -54,9 +54,13 @@ const metaPhotoOrder: Record<string, readonly string[]> = {
   ],
 };
 
-// A Meta aceita até 20 fotos adicionais/2.000 caracteres no atributo.
-// Não tentamos converter AVIF, redimensionar, recortar ou recriar originais.
-const META_IMAGE_EXTENSIONS = /\.(?:jpe?g|png|webp)(?:\?|$)/i;
+// A Meta exige JPEG ou PNG para a imagem principal e aceita até 20 adicionais.
+// Não tentamos converter AVIF/WebP, redimensionar, recortar ou recriar originais.
+const META_IMAGE_EXTENSIONS = /\.(?:jpe?g|png)(?:\?|$)/i;
+const META_JPEG_HERO: Record<string, string> = {
+  'igreja-quadrado-gg': '/pinterest/pins-v2/21-igreja-quadrado-gg.jpg',
+  'igrejinha-luminaria-trancoso': '/pinterest/pins-v2/02-igrejinha-luminaria-trancoso.jpg',
+};
 const MAX_ADDITIONAL_IMAGES = 20;
 const MAX_ADDITIONAL_CHARS = 2000;
 
@@ -75,7 +79,9 @@ function imagesForMeta(product: { id: string; images: string[] }): string[] {
   // Cada preferência é usada somente quando a foto existe na galeria original.
   // As demais seguem na ordem atual, inclusive novas fotos adicionadas ao site.
   const preferred = metaPhotoOrder[product.id] ?? [];
+  const fallbackHero = META_JPEG_HERO[product.id];
   const ordered = [
+    ...(fallbackHero ? [fallbackHero] : []),
     ...preferred.filter(path => eligible.includes(path)),
     ...eligible,
   ];
@@ -93,7 +99,7 @@ export function GET() {
     // jamais combinamos imagens entre opções, ainda que pertençam ao mesmo grupo.
     const images = imagesForMeta(p);
     const image = images[0];
-    if (p.displayOnly || !image || !Number.isFinite(p.price) || p.price <= 0) return [];
+    if (p.id === 'cachimbo' || p.displayOnly || !image || !Number.isFinite(p.price) || p.price <= 0) return [];
 
     const additional: string[] = [];
     for (const candidate of images.slice(1)) {

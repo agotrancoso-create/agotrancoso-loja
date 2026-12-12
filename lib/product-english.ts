@@ -108,6 +108,31 @@ const COPY: Record<string, EnglishCopy> = {
     title: 'Holy Family Ceramic Piece — Color or Gold | Agô',
     description: 'Ceramic Holy Family with Joseph, Mary and Baby Jesus, available in color and gold finishes.',
   },
+  'iemanja-manto-azul': {
+    name: 'Iemanjá with Blue Mantle',
+    title: 'Iemanjá with Blue Mantle | Agô Trancoso',
+    description: 'Figure of Iemanjá in a white dress and blue mantle, with shell details on the garment and headpiece. Images show the piece from the front and back.',
+  },
+  'congadeira': {
+    name: 'Congadeira Figurine',
+    title: 'Congadeira Figurine | Agô Trancoso',
+    description: 'Female figure in a full white dress with a neckline folded over the shoulders and a yellow-gold headpiece. Images show the piece from the front and back.',
+  },
+  'divino-ornamentado': {
+    name: 'Ornate Holy Spirit Plaque',
+    title: 'Ornate Holy Spirit Plaque | Agô Trancoso',
+    description: 'A white dove with open wings fills the center of the piece. Light leaves and flowers frame it in earthy tones; a hanging loop is on the back.',
+  },
+  'colares-de-contas': {
+    name: 'Natural-Tone Bead Necklaces',
+    title: 'Natural-Tone Bead Necklaces | Agô Trancoso',
+    description: 'Bead necklaces in different combinations of earth, pink, light and gold tones. Each necklace is sold separately.',
+  },
+  'casinha-colorida-nova': {
+    name: 'House Magnet',
+    title: 'Colorful House Magnet | Agô Trancoso',
+    description: 'House-shaped magnet for decorating metal surfaces such as a refrigerator. The façade combines white and yellow walls, a terracotta roof, and blue doors and windows.',
+  },
 };
 
 const CATEGORY_COPY: Record<string, string> = {

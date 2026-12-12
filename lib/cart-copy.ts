@@ -41,6 +41,11 @@ export const cartEnglish: Record<string, string> = {
   'Esfera Decorativa': 'Decorative Ceramic Sphere',
   'Colar da Igreja do Quadrado': 'Quadrado Church Necklace',
   'Ímã da Igrejinha de Trancoso': 'Trancoso Church Magnet',
+  'Iemanjá de Manto Azul': 'Iemanjá with Blue Mantle',
+  'Congadeira': 'Congadeira Figurine',
+  'Divino Espírito Santo Ornado': 'Ornate Holy Spirit Plaque',
+  'Colares de Contas em Tons Naturais': 'Natural-Tone Bead Necklaces',
+  'Casinha': 'House Magnet',
 
   'Subtotal': 'Subtotal',
   'Total': 'Total',

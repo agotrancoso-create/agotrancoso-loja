@@ -446,7 +446,7 @@
     {
       "id": "iemanja-manto-azul",
       "name": "Iemanjá de Manto Azul",
-      "description": "Figura de Iemanjá com vestido branco, manto azul e detalhes de conchas na roupa e no adorno da cabeça. As fotos mostram a peça de frente e de costas.",
+      "description": "Figura de Iemanjá com vestido branco, manto azul e detalhes de conchas na roupa e no adorno da cabeça. As imagens mostram a peça de frente e de costas.",
       "price": 0,
       "promotionalPrice": null,
       "currency": "BRL",
@@ -466,7 +466,7 @@
     {
       "id": "congadeira",
       "name": "Congadeira",
-      "description": "Figura feminina com vestido branco amplo, decote dobrado sobre os ombros e adorno amarelo-dourado na cabeça. As fotos mostram a peça de frente e de costas.",
+      "description": "Figura feminina com vestido branco amplo, decote dobrado sobre os ombros e adorno amarelo-dourado na cabeça. As imagens mostram a peça de frente e de costas.",
       "price": 0,
       "promotionalPrice": null,
       "currency": "BRL",
@@ -506,7 +506,7 @@
     {
       "id": "colares-de-contas",
       "name": "Colares de Contas em Tons Naturais",
-      "description": "A foto reúne três colares de contas arredondadas em tons terrosos, rosados, claros e dourados. Consulte a Agô para confirmar se as variações são vendidas juntas ou separadamente.",
+      "description": "Colares de contas arredondadas em diferentes combinações de tons terrosos, rosados, claros e dourados. Cada colar é vendido separadamente.",
       "price": 0,
       "promotionalPrice": null,
       "currency": "BRL",
@@ -518,14 +518,14 @@
       "available": false,
       "displayOnly": true,
       "stock": null,
-      "imageAlt": "Três colares com contas arredondadas em tons terrosos, claros, rosados e dourados",
+      "imageAlt": "Variações de colares com contas arredondadas em tons terrosos, claros, rosados e dourados",
       "displayLabel": "Presentes",
       "displayLabelEnglish": "Gifts"
     },
     {
       "id": "casinha-colorida-nova",
-      "name": "Casinha Colorida",
-      "description": "Peça decorativa em forma de casinha, com paredes brancas e amarelas, telhado terracota e portas e janelas azuis.",
+      "name": "Casinha",
+      "description": "Ímã em formato de casinha para decorar superfícies metálicas, como a geladeira. A fachada combina paredes brancas e amarelas, telhado terracota e portas e janelas azuis.",
       "price": 0,
       "promotionalPrice": null,
       "currency": "BRL",
@@ -537,7 +537,7 @@
       "available": false,
       "displayOnly": true,
       "stock": null,
-      "imageAlt": "Casinha decorativa com paredes brancas e amarelas, telhado terracota e portas e janelas azuis",
+      "imageAlt": "Ímã em forma de casinha com paredes brancas e amarelas, telhado terracota e portas e janelas azuis",
       "displayLabel": "Decoração",
       "displayLabelEnglish": "Home décor"
     }
