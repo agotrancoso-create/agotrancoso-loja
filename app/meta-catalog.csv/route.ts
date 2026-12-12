@@ -1,4 +1,5 @@
 import { getCatalogOffers } from '@/lib/products';
+import { ATTENTION_PRODUCT_ORDER } from '@/lib/merchandising';
 import { SITE_DOMAIN } from '@/lib/config';
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
@@ -17,13 +18,12 @@ function unmodifiedImageUrl(path: string): string {
   return url(existsSync(originalFile) ? originalPath : path);
 }
 
-// A curadoria afeta SOMENTE o feed da Meta. A galeria, os arquivos e a ordem do site
-// permanecem intactos. Duas capas JPEG aprovadas substituem imagens WebP no feed.
-// As fotos adicionais vêm da galeria da oferta; novas imagens entram ao final.
+// A ordem de merchandising define a sequência do feed e a imagem hero recomendada.
+// As fotos adicionais continuam disponíveis na galeria da oferta; nenhuma é removida.
 const metaPhotoOrder: Record<string, readonly string[]> = {
   'igreja-quadrado-p': [
-    '/produtos/igrejinha-luminaria-trancoso.jpg',
     '/produtos/catalogo/igreja-quadrado-p-2.jpg',
+    '/produtos/igrejinha-luminaria-trancoso.jpg',
   ],
   'casinha-luminaria': [
     '/produtos/catalogo/casinha-luminaria-1.jpg',
@@ -33,9 +33,9 @@ const metaPhotoOrder: Record<string, readonly string[]> = {
     '/produtos/catalogo/casinha-luminaria-4.jpg',
   ],
   'miniatura-quadrado-trancoso': [
-    '/produtos/catalogo/miniatura-quadrado-trancoso-5.jpg',
-    '/produtos/catalogo/miniatura-quadrado-trancoso-4.jpg',
     '/produtos/catalogo/miniatura-quadrado-trancoso-2.jpg',
+    '/produtos/catalogo/miniatura-quadrado-trancoso-4.jpg',
+    '/produtos/catalogo/miniatura-quadrado-trancoso-5.jpg',
   ],
   'estatueta-iemanja': [
     '/produtos/catalogo/estatueta-iemanja-1.jpg',
@@ -94,7 +94,12 @@ export function GET() {
     'link', 'image_link', 'brand', 'item_group_id', 'size', 'color',
     'sale_price', 'custom_label_0', 'additional_image_link',
   ];
-  const rows = getCatalogOffers().flatMap(({ product: p, groupId, size, color }) => {
+  const attentionRank = new Map<string, number>();
+  ATTENTION_PRODUCT_ORDER.forEach((id, index) => attentionRank.set(id, index));
+  const rows = getCatalogOffers()
+    .sort((a, b) => (attentionRank.get(a.groupId ?? a.product.id) ?? Number.MAX_SAFE_INTEGER) -
+      (attentionRank.get(b.groupId ?? b.product.id) ?? Number.MAX_SAFE_INTEGER))
+    .flatMap(({ product: p, groupId, size, color }) => {
     // getCatalogOffers() já isola cada tamanho/acabamento em um ID próprio;
     // jamais combinamos imagens entre opções, ainda que pertençam ao mesmo grupo.
     const images = imagesForMeta(p);
@@ -119,7 +124,7 @@ export function GET() {
       image, 'Agô Trancoso', groupId ?? '', size ?? '', color ?? '',
       sale, 'ago-site-automatico', additional.join(','),
     ]];
-  });
+    });
 
   return new Response(
     [headers, ...rows].map(row => row.map(csv).join(',')).join('\r\n') + '\r\n',

@@ -1,4 +1,5 @@
 import { getCatalogOffers, getEffectivePrice } from '@/lib/products';
+import { ATTENTION_PRODUCT_ORDER } from '@/lib/merchandising';
 import { SITE_DOMAIN } from '@/lib/config';
 
 // Feed público: https://www.agotrancoso.com.br/catalogo-meta.csv
@@ -19,8 +20,12 @@ const CATEGORIES: Record<string, string> = {
 };
 
 const JPEG_HERO: Record<string, string> = {
+  'igreja-quadrado-p': '/produtos/catalogo/igreja-quadrado-p-2.jpg',
   'igreja-quadrado-gg': '/pinterest/pins-v2/21-igreja-quadrado-gg.jpg',
   'igrejinha-luminaria-trancoso': '/pinterest/pins-v2/02-igrejinha-luminaria-trancoso.jpg',
+  'casinha-luminaria': '/produtos/catalogo/casinha-luminaria-1.jpg',
+  'miniatura-quadrado-trancoso': '/produtos/catalogo/miniatura-quadrado-trancoso-2.jpg',
+  'divino-espirito-santo': '/produtos/catalogo/divino-espirito-santo-2.jpg',
 };
 
 const HEADERS = [
@@ -40,7 +45,11 @@ function escapeCsv(input: unknown): string {
 }
 
 export async function GET() {
+  const attentionRank = new Map<string, number>();
+  ATTENTION_PRODUCT_ORDER.forEach((id, index) => attentionRank.set(id, index));
   const offers = getCatalogOffers()
+    .sort((a, b) => (attentionRank.get(a.groupId ?? a.product.id) ?? Number.MAX_SAFE_INTEGER) -
+      (attentionRank.get(b.groupId ?? b.product.id) ?? Number.MAX_SAFE_INTEGER))
     .filter(({ product }) =>
       product.id !== 'cachimbo' &&
       !product.displayOnly &&

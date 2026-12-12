@@ -466,7 +466,7 @@
     {
       "id": "congadeira",
       "name": "Congadeira",
-      "description": "Figura feminina com vestido branco amplo, decote dobrado sobre os ombros e adorno amarelo-dourado na cabeça. As imagens mostram a peça de frente e de costas.",
+      "description": "Figura feminina com vestido branco amplo, decote dobrado sobre os ombros e a cabeça coberta por uma peça amarelo-dourada. As imagens mostram a peça de frente e de costas.",
       "price": 0,
       "promotionalPrice": null,
       "currency": "BRL",
@@ -479,7 +479,7 @@
       "available": false,
       "displayOnly": true,
       "stock": null,
-      "imageAlt": "Figura feminina com vestido branco amplo e adorno dourado na cabeça, vista de frente",
+      "imageAlt": "Figura feminina com vestido branco amplo e a cabeça coberta por uma peça amarelo-dourada, vista de frente",
       "displayLabel": "Decoração",
       "displayLabelEnglish": "Home décor"
     },
@@ -524,8 +524,8 @@
     },
     {
       "id": "casinha-colorida-nova",
-      "name": "Casinha",
-      "description": "Ímã em formato de casinha para decorar superfícies metálicas, como a geladeira. A fachada combina paredes brancas e amarelas, telhado terracota e portas e janelas azuis.",
+      "name": "Ímã de Casinhas",
+      "description": "Ímã decorativo com duas casinhas coloridas, para fixar em superfícies metálicas, como a geladeira.",
       "price": 0,
       "promotionalPrice": null,
       "currency": "BRL",
@@ -537,7 +537,7 @@
       "available": false,
       "displayOnly": true,
       "stock": null,
-      "imageAlt": "Ímã em forma de casinha com paredes brancas e amarelas, telhado terracota e portas e janelas azuis",
+      "imageAlt": "Ímã de casinhas coloridas, com duas casas unidas em uma peça",
       "displayLabel": "Decoração",
       "displayLabelEnglish": "Home décor"
     }
