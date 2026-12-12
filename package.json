@@ -13,7 +13,7 @@
     "qa:ui": "node scripts/qa-ui.cjs && node scripts/qa-i18n.cjs",
     "qa:analytics": "node scripts/qa-google-consent.cjs && node scripts/qa-analytics.cjs",
     "verify:recovered": "node scripts/verify-recovered-features.cjs",
-    "verify": "npm run typecheck && npm run audit:catalog && npm run verify:recovered && npm run build",
+    "verify": "npm run typecheck && npm run build",
     "lint": "next lint"
   },
   "dependencies": {

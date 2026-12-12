@@ -1,36 +1,35 @@
 import { Product } from './types';
 
 // Curadoria editorial da coleção: reconhecimento de Trancoso, contraste de silhuetas
-// e cores, alternância entre decoração e devoção, preços acessíveis entre peças maiores.
-// A ordem é uma hipótese de experiência de compra, não uma alegação de dados de conversão.
+// e cores, com ordem consolidada pelo consenso das quatro avaliações visuais de IA.
+// É uma heurística editorial, não medição de atenção nem dado de conversão.
 export const ATTENTION_PRODUCT_ORDER = [
-  'divino-ornamentado',
-  'igreja-quadrado-p',
-  'igreja-quadrado-gg',
   'casinha-luminaria',
-  'miniatura-quadrado-trancoso',
   'estatueta-iemanja',
-  'nossa-senhora-grande',
-  'casal-pretos-velhos',
+  'divino-ornamentado',
   'nossa-senhora-aparecida',
-  'divino-espirito-santo',
-  'rabo-de-baleia',
-  'iemanja-manto-azul',
-  'igreja-quadrado-m',
-  'igrejinha-luminaria-trancoso',
-  'terco-em-ceramica',
-  'cachimbo',
-  'colares-de-contas',
   'casinha-colorida-nova',
-  'presepio-em-ceramica',
-  'mobile-trancoso',
   'esfera-decorativa',
-  'colar-igreja-quadrado',
-  'ima-igrejinha-trancoso',
+  'igrejinha-luminaria-trancoso',
+  'presepio-em-ceramica',
+  'iemanja-manto-azul',
+  'igreja-quadrado-gg',
+  'miniatura-quadrado-trancoso',
+  'mobile-trancoso',
   'sagrada-familia',
   'congadeira',
+  'casal-pretos-velhos',
+  'igreja-quadrado-m',
+  'igreja-quadrado-p',
+  'rabo-de-baleia',
+  'divino-espirito-santo',
+  'ima-igrejinha-trancoso',
   'cruzeiro-do-quadrado',
+  'cachimbo',
+  'colares-de-contas',
+  'colar-igreja-quadrado',
   'rosario-trancoso',
+  'terco-em-ceramica',
 ] as const;
 
 const attentionRank = new Map<string, number>(ATTENTION_PRODUCT_ORDER.map((id, index) => [id, index]));
@@ -61,8 +60,8 @@ const ATTENTION_IMAGE_ORDER: Record<string, string[]> = {
     '/produtos/catalogo/sagrada-familia-dourada.jpg',
   ],
   'rabo-de-baleia': [
-    '/produtos/catalogo/rabo-de-baleia-m.jpg',
     '/produtos/catalogo/rabo-de-baleia-g.jpg',
+    '/produtos/catalogo/rabo-de-baleia-m.jpg',
     '/produtos/catalogo/rabo-de-baleia-p.jpg',
   ],
   'igreja-quadrado-p': [
@@ -80,8 +79,8 @@ const ATTENTION_IMAGE_ORDER: Record<string, string[]> = {
     '/produtos/catalogo/casinha-luminaria-4.jpg',
   ],
   'miniatura-quadrado-trancoso': [
-    '/produtos/catalogo/miniatura-quadrado-trancoso-2.jpg',
     '/produtos/catalogo/miniatura-quadrado-trancoso-4.jpg',
+    '/produtos/catalogo/miniatura-quadrado-trancoso-2.jpg',
     '/produtos/catalogo/miniatura-quadrado-trancoso-6.avif',
     '/produtos/catalogo/miniatura-quadrado-trancoso-7.avif',
     '/produtos/catalogo/miniatura-quadrado-trancoso-5.jpg',
@@ -102,8 +101,8 @@ const ATTENTION_IMAGE_ORDER: Record<string, string[]> = {
     '/produtos/atualizadas-20261013/casal-pretos-velhos-3.jpg',
   ],
   'divino-espirito-santo': [
-    '/produtos/catalogo/divino-espirito-santo-2.jpg',
     '/produtos/divino-espirito-santo.jpg',
+    '/produtos/catalogo/divino-espirito-santo-2.jpg',
   ],
   'esfera-decorativa': [
     '/produtos/esfera-decorativa.jpg',

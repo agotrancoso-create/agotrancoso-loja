@@ -29,9 +29,9 @@ function productImageAlt(product: Product) {
   return product.imageAlt || `${product.name} em cerâmica disponível na Agô Trancoso`;
 }
 
-type ProductCardProps = { product: Product; priority?: boolean; listName?: string };
+type ProductCardProps = { product: Product; priority?: boolean; listName?: string; className?: string };
 
-export default function ProductCard({ product, priority = false, listName = 'Coleção Agô' }: ProductCardProps) {
+export default function ProductCard({ product, priority = false, listName = 'Coleção Agô', className }: ProductCardProps) {
   const english = useSiteEnglish();
   const name = english ? (cartEnglish[product.name] ?? product.name) : product.name;
   const { addItem } = useCart();
@@ -54,7 +54,7 @@ export default function ProductCard({ product, priority = false, listName = 'Col
   const marketingItem = { item_id: product.id, item_name: product.name, price, quantity: 1, item_category: product.category };
 
   return (
-    <article data-no-translate="true" className="product-card group" data-product-id={product.id}>
+    <article data-no-translate="true" className={`product-card group${className ? ` ${className}` : ''}`} data-product-id={product.id}>
       <Link
         href={`${english ? "/en" : ""}/produtos/${product.id}`}
         className="product-card-main"

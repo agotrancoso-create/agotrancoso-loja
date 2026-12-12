@@ -24,8 +24,8 @@ const JPEG_HERO: Record<string, string> = {
   'igreja-quadrado-gg': '/pinterest/pins-v2/21-igreja-quadrado-gg.jpg',
   'igrejinha-luminaria-trancoso': '/pinterest/pins-v2/02-igrejinha-luminaria-trancoso.jpg',
   'casinha-luminaria': '/produtos/catalogo/casinha-luminaria-1.jpg',
-  'miniatura-quadrado-trancoso': '/produtos/catalogo/miniatura-quadrado-trancoso-2.jpg',
-  'divino-espirito-santo': '/produtos/catalogo/divino-espirito-santo-2.jpg',
+  'miniatura-quadrado-trancoso': '/produtos/catalogo/miniatura-quadrado-trancoso-4.jpg',
+  'divino-espirito-santo': '/produtos/divino-espirito-santo.jpg',
 };
 
 const HEADERS = [

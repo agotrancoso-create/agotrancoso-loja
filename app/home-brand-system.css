@@ -26,3 +26,6 @@ html, body { background-color: var(--ivory); }
 @media (hover: none), (pointer: coarse) {
   .ago-home .ago-cinematic-image, .ago-home .ago-parallax-photo { transform:none!important; will-change:auto!important; }
 }
+
+/* O destaque adicional completa a grade desktop; em telas de duas colunas mantemos os oito cartões atuais. */
+@media(max-width:900px){.ago-home .home-featured-desktop-only{display:none!important}}

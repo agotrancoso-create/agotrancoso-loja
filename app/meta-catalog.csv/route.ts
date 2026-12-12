@@ -33,8 +33,8 @@ const metaPhotoOrder: Record<string, readonly string[]> = {
     '/produtos/catalogo/casinha-luminaria-4.jpg',
   ],
   'miniatura-quadrado-trancoso': [
-    '/produtos/catalogo/miniatura-quadrado-trancoso-2.jpg',
     '/produtos/catalogo/miniatura-quadrado-trancoso-4.jpg',
+    '/produtos/catalogo/miniatura-quadrado-trancoso-2.jpg',
     '/produtos/catalogo/miniatura-quadrado-trancoso-5.jpg',
   ],
   'estatueta-iemanja': [
@@ -49,8 +49,8 @@ const metaPhotoOrder: Record<string, readonly string[]> = {
     '/produtos/catalogo/casal-pretos-velhos-2.jpg',
   ],
   'divino-espirito-santo': [
-    '/produtos/catalogo/divino-espirito-santo-2.jpg',
     '/produtos/divino-espirito-santo.jpg',
+    '/produtos/catalogo/divino-espirito-santo-2.jpg',
   ],
 };
 
