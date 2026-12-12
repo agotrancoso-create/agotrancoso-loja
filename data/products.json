@@ -485,7 +485,7 @@
     },
     {
       "id": "divino-ornamentado",
-      "name": "Divino Espírito Santo Ornado",
+      "name": "Divino Espírito Santo Grande",
       "description": "Uma pomba branca de asas abertas ocupa o centro da peça. Folhas e flores claras formam uma moldura em tons terrosos; no verso há um aro para pendurar.",
       "price": 0,
       "promotionalPrice": null,
@@ -505,7 +505,7 @@
     },
     {
       "id": "colares-de-contas",
-      "name": "Colares de Contas em Tons Naturais",
+      "name": "Colares de Contas em Diferentes Tons",
       "description": "Colares de contas arredondadas em diferentes combinações de tons terrosos, rosados, claros e dourados. Cada colar é vendido separadamente.",
       "price": 0,
       "promotionalPrice": null,

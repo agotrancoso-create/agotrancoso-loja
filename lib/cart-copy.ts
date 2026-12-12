@@ -43,8 +43,8 @@ export const cartEnglish: Record<string, string> = {
   'Ímã da Igrejinha de Trancoso': 'Trancoso Church Magnet',
   'Iemanjá de Manto Azul': 'Iemanjá with Blue Mantle',
   'Congadeira': 'Congadeira Figurine',
-  'Divino Espírito Santo Ornado': 'Ornate Holy Spirit Plaque',
-  'Colares de Contas em Tons Naturais': 'Natural-Tone Bead Necklaces',
+  'Divino Espírito Santo Grande': 'Large Holy Spirit Plaque',
+  'Colares de Contas em Diferentes Tons': 'Bead Necklaces in Different Tones',
   'Casinha': 'House Magnet',
 
   'Subtotal': 'Subtotal',
