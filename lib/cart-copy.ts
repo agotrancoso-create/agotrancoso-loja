@@ -45,7 +45,7 @@ export const cartEnglish: Record<string, string> = {
   'Congadeira': 'Congadeira Figurine',
   'Divino Espírito Santo Grande': 'Large Holy Spirit Plaque',
   'Colares de Contas em Diferentes Tons': 'Bead Necklaces in Different Tones',
-  'Casinha': 'House Magnet',
+  'Ímã de Casinhas': 'Colorful Two-House Magnet',
 
   'Subtotal': 'Subtotal',
   'Total': 'Total',
