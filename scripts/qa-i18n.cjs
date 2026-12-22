@@ -54,11 +54,11 @@ async function assertNoOverflow(page, label) {
 async function run() {
   await waitForServer();
 
-  const automaticEn = await requestWithHeaders({ Host: 'www.agotrancoso.com.br', 'Accept-Language': 'en-US,en;q=0.9' });
+  const automaticEn = await requestWithHeaders({ Host: 'agotrancoso.vercel.app', 'Accept-Language': 'en-US,en;q=0.9' });
   assert.equal(automaticEn.status, 200, 'Canonical Portuguese URL must stay stable for crawlers regardless of browser language');
   assert.ok(!automaticEn.location, 'English browser must not be redirected away from the canonical URL');
 
-  const automaticPt = await requestWithHeaders({ Host: 'www.agotrancoso.com.br', 'Accept-Language': 'pt-BR,pt;q=0.9' });
+  const automaticPt = await requestWithHeaders({ Host: 'agotrancoso.vercel.app', 'Accept-Language': 'pt-BR,pt;q=0.9' });
   assert.notEqual(automaticPt.status, 307, 'Portuguese browser must not be redirected to English');
 
   browser = await chromium.launch({

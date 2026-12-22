@@ -10,8 +10,8 @@ export const WHATSAPP_NUMBER = configuredWhatsApp === '557398558124'
 
 export const INSTAGRAM_HANDLE = 'agotrancoso';
 export const INSTAGRAM_URL = `https://www.instagram.com/${INSTAGRAM_HANDLE}`;
-export const SITE_DOMAIN = 'https://www.agotrancoso.com.br';
-export const SITE_DOMAIN_LABEL = 'www.agotrancoso.com.br';
+export const SITE_DOMAIN = 'https://agotrancoso.vercel.app';
+export const SITE_DOMAIN_LABEL = 'agotrancoso.vercel.app';
 export const INTERNATIONAL_SHIPPING_PATH = '/envio-internacional';
 
 export function whatsappLink(message: string) {

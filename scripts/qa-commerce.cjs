@@ -38,6 +38,9 @@ async function checkout(items,coupon='',overrides={}) {
   return {status:response.status,data:await response.json()};
 }
 (async()=>{
+  process.env.VERCEL_ENV='production';
+  process.env.VERCEL_URL='agotrancoso-preview.vercel.app';
+  process.env.NEXT_PUBLIC_SITE_URL='https://www.agotrancoso.com.br';
   const { productSearchScore } = require('../lib/product-search.ts');
   const { cartEnglish } = require('../lib/cart-copy.ts');
   for (const product of getAllProducts()) {
@@ -95,7 +98,9 @@ async function checkout(items,coupon='',overrides={}) {
     assert.equal(status,200);const subtotal=(product.promotionalPrice??price)*quantity;const discount=coupon?Number((subtotal*.03).toFixed(2)):0;
     assert.equal(data.subtotal,subtotal);assert.equal(data.discount,discount);assert.equal(data.shippingValue,shouldOfferFreeShipping(subtotal)?0:39.9);
     assert.equal(payload.items.reduce((sum,i)=>sum+i.quantity*i.price,0),Math.round((subtotal-discount+data.shippingValue)*100));
-    assert.equal(payload.customer.name,'Pessoa Teste');assert.equal(payload.customer.phone_number,'+5573999999999');assert.equal(payload.address.complement,'');assert.ok(payload.redirect_url.includes('/confirmacao?pedido='));assert.ok(payload.webhook_url.endsWith('/api/webhooks/infinitepay'));
+    assert.equal(payload.customer.name,'Pessoa Teste');assert.equal(payload.customer.phone_number,'+5573999999999');assert.equal(payload.address.complement,'');
+    assert.ok(payload.redirect_url.startsWith('https://agotrancoso.vercel.app/confirmacao?pedido='));
+    assert.equal(payload.webhook_url,'https://agotrancoso.vercel.app/api/webhooks/infinitepay');
     assert.equal(capturedSnapshot.valueCents, Math.round(data.total * 100));
     assert.equal(capturedSnapshot.items.reduce((sum,item)=>sum+item.unitPriceCents*item.quantity,0)+capturedSnapshot.shippingCents, capturedSnapshot.valueCents, 'snapshot must use charged discounted unit prices');
     assert.equal(capturedSnapshot.currency, 'BRL');
@@ -145,6 +150,19 @@ async function checkout(items,coupon='',overrides={}) {
     {Carrier:'Correios',ServiceDescription:'SEDEX',DeliveryTime:3},
   ]}));
   assert.equal((await getShippingDeadlineQuote({destinationCep:'01310100',subtotal:480})).estimated, true, 'SEDEX must not be presented as a PAC deadline');
+  fail=false;
+  process.env.VERCEL_ENV='preview';
+  process.env.VERCEL_URL='agotrancoso-git-preview.vercel.app';
+  global.fetch = async (url, options) => {
+    assert.equal(url,'https://api.checkout.infinitepay.io/links');
+    payload=JSON.parse(options.body);
+    return new Response(JSON.stringify({url:'https://checkout.infinitepay.io/test-only'}),{status:200});
+  };
+  const previewCheckout=await checkout([{productId:'igreja-quadrado-p',quantity:1}]);
+  assert.equal(previewCheckout.status,200);
+  assert.ok(payload.redirect_url.startsWith('https://agotrancoso-git-preview.vercel.app/confirmacao?pedido='));
+  assert.equal(payload.webhook_url,'https://agotrancoso-git-preview.vercel.app/api/webhooks/infinitepay');
   console.log('PASS Correios origin/destination, provider outage without fabricated deadlines, and Correios-only Frenet services');
+  console.log('PASS InfinitePay mock uses the new canonical host in production despite stale NEXT_PUBLIC_SITE_URL and the deployment URL in previews');
   console.log(`PASS ${cases} price/quantity/coupon combinations, recipient and provider-safe delivery complement, official alphanumeric CNPJ, R$500 products-only shipping boundary, Iemanjá and Miniatura R$519.90 totals, clear shipping line, cent allocation, identity rejection, invalid data, provider failure`);
 })().catch(error=>{console.error(error);process.exitCode=1});

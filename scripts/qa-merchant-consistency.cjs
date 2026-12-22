@@ -6,7 +6,7 @@ require('./register-qa-typescript.cjs');
 const {getAllProducts,getProductById,getEffectivePrice}=require('../lib/products.ts');
 const {getAttentionOrderedImages}=require('../lib/merchandising.ts');
 const {getShippingPrice}=require('../lib/shipping.ts');
-const domain='https://www.agotrancoso.com.br';
+const domain='https://agotrancoso.vercel.app';
 const base=process.env.QA_BASE_URL || 'http://127.0.0.1:3114';
 const server=process.env.QA_BASE_URL?null:spawn(process.execPath,['node_modules/next/dist/bin/next','start','-H','127.0.0.1','-p','3114'],{stdio:['ignore','pipe','pipe']});
 const decode=s=>s.replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&apos;/g,"'");

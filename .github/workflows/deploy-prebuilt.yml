@@ -72,19 +72,18 @@ jobs:
           echo "Deployment URL did not expose expected build version $expected"
           exit 1
 
-      - name: Verify public domains
+      - name: Verify public production alias
         shell: bash
         run: |
           expected="${GITHUB_SHA:0:12}"
-          www=$(curl --fail --silent --show-error -H 'Cache-Control: no-cache' "https://www.agotrancoso.com.br/api/health?build=${GITHUB_RUN_ID}" || true)
-          www_version=$(printf '%s' "$www" | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{try{process.stdout.write(JSON.parse(s).version||'')}catch{}})")
-          test "$www_version" = "$expected"
-
-          apex_final=$(curl --fail --silent --show-error -L -o /tmp/ago-apex-health.json -w '%{url_effective}' "https://agotrancoso.com.br/api/health?build=${GITHUB_RUN_ID}")
-          apex_version=$(node -e "const fs=require('fs');try{process.stdout.write(JSON.parse(fs.readFileSync('/tmp/ago-apex-health.json','utf8')).version||'')}catch{}")
-          test "$apex_version" = "$expected"
-          case "$apex_final" in
-            https://www.agotrancoso.com.br/*) ;;
-            *) echo "Apex did not canonicalize to www: $apex_final"; exit 1;;
-          esac
-          echo "Both public domains serve $expected; apex canonicalizes to www."
+          for attempt in {1..120}; do
+            body=$(curl --fail --silent --show-error -H 'Cache-Control: no-cache' "https://agotrancoso.vercel.app/api/health?build=${GITHUB_RUN_ID}-${attempt}" || true)
+            version=$(printf '%s' "$body" | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{try{process.stdout.write(JSON.parse(s).version||'')}catch{}})")
+            if [ "$version" = "$expected" ]; then
+              echo "Public production alias agotrancoso.vercel.app is serving $version"
+              exit 0
+            fi
+            sleep 2
+          done
+          echo "Public production alias did not expose expected build version $expected"
+          exit 1

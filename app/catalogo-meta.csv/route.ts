@@ -2,7 +2,7 @@ import { getCatalogOffers, getEffectivePrice } from '@/lib/products';
 import { ATTENTION_PRODUCT_ORDER } from '@/lib/merchandising';
 import { SITE_DOMAIN } from '@/lib/config';
 
-// Feed público: https://www.agotrancoso.com.br/catalogo-meta.csv
+// Feed público: https://agotrancoso.vercel.app/catalogo-meta.csv
 // Gerado a partir das mesmas fichas de produto e variantes usadas no checkout.
 // Atualiza com o deploy do site; a Meta deve buscar o link em intervalos regulares.
 // Omitimos "cachimbo" para evitar listagem de possível acessório de tabaco,

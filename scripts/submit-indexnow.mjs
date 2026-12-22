@@ -1,4 +1,4 @@
-const SITE = 'https://www.agotrancoso.com.br';
+const SITE = 'https://agotrancoso.vercel.app';
 const INDEXNOW_KEY = '7c9f4d6a3e2b1c8f5a0d9e6b4c7f2a31';
 const KEY_LOCATION = `${SITE}/${INDEXNOW_KEY}.txt`;
 
@@ -24,7 +24,7 @@ async function main() {
     method: 'POST',
     headers: { 'Content-Type': 'application/json; charset=utf-8' },
     body: JSON.stringify({
-      host: 'www.agotrancoso.com.br',
+      host: 'agotrancoso.vercel.app',
       key: INDEXNOW_KEY,
       keyLocation: KEY_LOCATION,
       urlList: urls,

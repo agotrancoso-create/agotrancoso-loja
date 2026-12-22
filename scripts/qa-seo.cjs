@@ -35,8 +35,8 @@ function meta(page, key){const tags=page.match(/<meta\b[^>]*>/g)||[];return tags
   for(const crawler of ['Googlebot','Googlebot-Image','Bingbot','OAI-SearchBot','ChatGPT-User']){
     assert.ok(robots.includes(`User-Agent: ${crawler}`)||robots.includes(`User-agent: ${crawler}`),`robots.txt must explicitly allow ${crawler}`);
   }
-  assert.ok(robots.includes('https://www.agotrancoso.com.br/sitemap.xml'),'robots.txt must expose the canonical sitemap');
-  assert.ok(robots.includes('https://www.agotrancoso.com.br/image-sitemap.xml'),'robots.txt must expose the image sitemap');
+  assert.ok(robots.includes('https://agotrancoso.vercel.app/sitemap.xml'),'robots.txt must expose the canonical sitemap');
+  assert.ok(robots.includes('https://agotrancoso.vercel.app/image-sitemap.xml'),'robots.txt must expose the image sitemap');
 
   const indexNowKey=(await (await response(`/${INDEXNOW_KEY}.txt`)).text()).trim();
   assert.equal(indexNowKey,INDEXNOW_KEY,'IndexNow ownership key must be publicly verifiable');
@@ -53,10 +53,10 @@ function meta(page, key){const tags=page.match(/<meta\b[^>]*>/g)||[];return tags
   assert.ok(!premium.includes('href="/produtos/nossa-senhora-grande"'),'R$ 3.000 belongs to the up-to-R$3.000 range');
   for(const path of ['/decoracao-em-ceramica','/produtos','/nossa-essencia','/contato','/produtos/estatueta-iemanja','/produtos/miniatura-quadrado-trancoso']){
     const page=await html(path);
-    assert.ok(meta(page,'og:image')?.includes('https://www.agotrancoso.com.br/'),`Missing absolute social image: ${path}`);
+    assert.ok(meta(page,'og:image')?.includes('https://agotrancoso.vercel.app/'),`Missing absolute social image: ${path}`);
     assert.ok(meta(page,'twitter:image'),`Missing Twitter image: ${path}`);
     assert.ok(meta(page,'og:title'),`Missing social title: ${path}`);
-    assert.ok(page.includes(`rel="canonical" href="https://www.agotrancoso.com.br${path}"`),`Canonical: ${path}`);
+    assert.ok(page.includes(`rel="canonical" href="https://agotrancoso.vercel.app${path}"`),`Canonical: ${path}`);
   }
   for(const id of ['estatueta-iemanja','miniatura-quadrado-trancoso']){
     const page=await html('/produtos/'+id);

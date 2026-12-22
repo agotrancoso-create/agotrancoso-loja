@@ -9,7 +9,7 @@ async function check(pathname, editing, expectedRequests) {
   let replacements = 0;
   let checkVersion;
   const window = {
-    location: {pathname, href: 'https://www.agotrancoso.com.br' + pathname, replace() {replacements++;}},
+    location: {pathname, href: 'https://agotrancoso.vercel.app' + pathname, replace() {replacements++;}},
     addEventListener() {},
     setInterval(fn) {checkVersion = fn;},
     setTimeout() {},

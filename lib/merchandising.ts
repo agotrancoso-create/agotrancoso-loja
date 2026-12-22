@@ -65,8 +65,8 @@ const ATTENTION_IMAGE_ORDER: Record<string, string[]> = {
     '/produtos/catalogo/rabo-de-baleia-p.jpg',
   ],
   'igreja-quadrado-p': [
-    '/produtos/catalogo/igreja-quadrado-p-2.jpg',
     '/produtos/igrejinha-luminaria-trancoso.jpg',
+    '/produtos/catalogo/igreja-quadrado-p-2.jpg',
   ],
   'igrejinha-luminaria-trancoso': [
     '/produtos/catalogo/igrejinha-luminaria-frontal-960-lossless.webp',
@@ -80,10 +80,10 @@ const ATTENTION_IMAGE_ORDER: Record<string, string[]> = {
   ],
   'miniatura-quadrado-trancoso': [
     '/produtos/catalogo/miniatura-quadrado-trancoso-4.jpg',
+    '/produtos/catalogo/miniatura-quadrado-trancoso-5.jpg',
     '/produtos/catalogo/miniatura-quadrado-trancoso-2.jpg',
     '/produtos/catalogo/miniatura-quadrado-trancoso-6.avif',
     '/produtos/catalogo/miniatura-quadrado-trancoso-7.avif',
-    '/produtos/catalogo/miniatura-quadrado-trancoso-5.jpg',
   ],
   'estatueta-iemanja': [
     '/produtos/catalogo/estatueta-iemanja-1.jpg',
@@ -97,12 +97,12 @@ const ATTENTION_IMAGE_ORDER: Record<string, string[]> = {
   ],
   'casal-pretos-velhos': [
     '/produtos/catalogo/casal-pretos-velhos-1.jpg',
-    '/produtos/catalogo/casal-pretos-velhos-2.jpg',
     '/produtos/atualizadas-20261013/casal-pretos-velhos-3.jpg',
+    '/produtos/catalogo/casal-pretos-velhos-2.jpg',
   ],
   'divino-espirito-santo': [
-    '/produtos/divino-espirito-santo.jpg',
     '/produtos/catalogo/divino-espirito-santo-2.jpg',
+    '/produtos/divino-espirito-santo.jpg',
   ],
   'esfera-decorativa': [
     '/produtos/esfera-decorativa.jpg',
