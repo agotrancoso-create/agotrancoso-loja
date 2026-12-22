@@ -61,7 +61,11 @@ export async function POST(req: Request) {
     });
 
     const orderId = `AGO-INT-${Date.now()}-${Math.random().toString(36).slice(2, 8).toUpperCase()}`;
-    const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || SITE_DOMAIN).replace(/\/$/, '');
+    const siteUrl = (process.env.VERCEL_ENV === 'production'
+      ? SITE_DOMAIN
+      : process.env.VERCEL_URL
+        ? `https://${process.env.VERCEL_URL}`
+        : process.env.NEXT_PUBLIC_SITE_URL || SITE_DOMAIN).replace(/\/$/, '');
     const localePrefix = english ? '/en' : '';
     const shippingAmount = Math.round(shipping.price * 100);
 

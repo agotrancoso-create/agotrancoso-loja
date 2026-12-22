@@ -15,12 +15,12 @@ const RECOVERED_PRODUCT_GALLERIES: Record<string, string[]> = {
   ],
   'casal-pretos-velhos': [
     '/produtos/catalogo/casal-pretos-velhos-1.jpg',
-    '/produtos/catalogo/casal-pretos-velhos-2.jpg',
     '/produtos/atualizadas-20261013/casal-pretos-velhos-3.jpg',
+    '/produtos/catalogo/casal-pretos-velhos-2.jpg',
   ],
   'casinha-luminaria': [
-    '/produtos/casinha-luminaria.jpg',
     '/produtos/catalogo/casinha-luminaria-1.jpg',
+    '/produtos/casinha-luminaria.jpg',
     '/produtos/catalogo/casinha-luminaria-2.jpg',
     '/produtos/catalogo/casinha-luminaria-3.jpg',
     '/produtos/catalogo/casinha-luminaria-4.jpg',
@@ -35,10 +35,10 @@ const RECOVERED_PRODUCT_GALLERIES: Record<string, string[]> = {
   ],
   'miniatura-quadrado-trancoso': [
     '/produtos/catalogo/miniatura-quadrado-trancoso-4.jpg',
-    '/produtos/catalogo/miniatura-quadrado-trancoso-6.avif',
-    '/produtos/catalogo/miniatura-quadrado-trancoso-7.avif',
     '/produtos/catalogo/miniatura-quadrado-trancoso-5.jpg',
     '/produtos/catalogo/miniatura-quadrado-trancoso-2.jpg',
+    '/produtos/catalogo/miniatura-quadrado-trancoso-6.avif',
+    '/produtos/catalogo/miniatura-quadrado-trancoso-7.avif',
   ],
 };
 

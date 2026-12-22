@@ -127,7 +127,11 @@ export async function POST(req: Request) {
       reservedOrderNsu = orderNsu;
     }
 
-    const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || SITE_DOMAIN).replace(/\/$/, '');
+    const siteUrl = (process.env.VERCEL_ENV === 'production'
+      ? SITE_DOMAIN
+      : process.env.VERCEL_URL
+        ? `https://${process.env.VERCEL_URL}`
+        : process.env.NEXT_PUBLIC_SITE_URL || SITE_DOMAIN).replace(/\/$/, '');
     const originalComplement = String(address.complement ?? '').trim();
     // InfinitePay limits this delivery field to 50 characters. Identity is
     // already validated separately and must never be appended to the address.
