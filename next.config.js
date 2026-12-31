@@ -20,7 +20,7 @@ const nextConfig = {
       {
         source: '/:path*',
         has: [{ type: 'host', value: 'agotrancoso.com.br' }],
-        destination: 'https://www.agotrancoso.com.br/:path*',
+        destination: 'https://agotrancoso.vercel.app/:path*',
         permanent: true,
       },
     ];
