@@ -195,3 +195,7 @@ export function getRelatedProductIds(productId: string): string[] {
   'rosario-trancoso',
   'nossa-senhora-grande',
 );
+// O mapa de posições é criado na carga do módulo, antes da ordem
+// acima; reconstrói para a nova ordem valer na ordenação.
+attentionRank.clear();
+ATTENTION_PRODUCT_ORDER.forEach((id, index) => attentionRank.set(id, index));
