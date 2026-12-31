@@ -73,7 +73,7 @@ export default function ProductCard({ product, priority = false, listName = 'Col
             <div className="price-row"><span className="old-price">{formatBRL(product.price)}</span><span className="current-price">{formatBRL(price)}</span></div>
           ) : <p className="current-price">{formatBRL(price)}</p>}
           <p className="mt-1.5 text-[0.68rem] font-semibold uppercase tracking-[0.08em] text-[#765e52]">
-            {english ? (product.displayLabelEnglish ?? 'Handmade ceramic') : (product.displayLabel ?? 'Cerâmica artesanal')}{freeShipping ? (english ? ' · Free shipping in Brazil' : ' · Frete grátis no Brasil') : ''}
+            {english ? (product.displayLabelEnglish ?? 'ceramic ceramic') : (product.displayLabel ?? 'cerâmica')}{freeShipping ? (english ? ' · Free shipping in Brazil' : ' · Frete grátis no Brasil') : ''}
           </p>
         </div>
       </Link>
