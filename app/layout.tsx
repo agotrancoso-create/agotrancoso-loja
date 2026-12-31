@@ -192,3 +192,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
     </html>
   );
 }
+// Verificação do Google Search Console (meta google-site-verification).
+(metadata as { verification?: { google?: string } }).verification = {
+  google: 'VtaV94tZzeVUnAivgJzzZM3bcmflhVRDJkoWH9XBKkw',
+};
