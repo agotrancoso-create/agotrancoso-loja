@@ -95,7 +95,7 @@ const PRODUCT_SEO: Record<string, { title: string; description: string }> = {
   },
   'rosario-trancoso': {
     title: 'Rosário com Igreja do Quadrado de Trancoso em Cerâmica | Agô',
-    description: 'Rosário de contas de cerâmica com medalhão da Igreja do Quadrado de Trancoso, unindo devoção e lembrança da vila.',
+    description: 'Rosário de contas de cerâmica com medalhão da Igreja do Quadrado de Trancoso, unindo devoção e peça em cerâmica da vila.',
   },
   'esfera-decorativa': {
     title: 'Esfera Decorativa em Cerâmica Terracota | Agô Trancoso',
@@ -103,11 +103,11 @@ const PRODUCT_SEO: Record<string, { title: string; description: string }> = {
   },
   'colar-igreja-quadrado': {
     title: 'Colar da Igrejinha do Quadrado de Trancoso em Cerâmica | Agô',
-    description: 'Colar com pingente em cerâmica inspirado na Igreja de São João Batista, no Quadrado de Trancoso. Uma lembrança para usar ou presentear.',
+    description: 'Colar com pingente em cerâmica inspirado na Igreja de São João Batista, no Quadrado de Trancoso. Uma peça em cerâmica para usar ou decorar.',
   },
   'ima-igrejinha-trancoso': {
     title: 'Ímã da Igrejinha do Quadrado de Trancoso em Cerâmica | Agô',
-    description: 'Ímã em cerâmica com a fachada da Igreja de São João Batista, a Igrejinha do Quadrado de Trancoso. Lembrança pequena para presentear.',
+    description: 'Ímã em cerâmica com a fachada da Igreja de São João Batista, a Igrejinha do Quadrado de Trancoso. peça em cerâmica pequena para decorar.',
   },
   'rabo-de-baleia': {
     title: 'Rabo de Baleia Decorativo em Cerâmica P, M e G | Agô Trancoso',
@@ -284,7 +284,7 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
 
           <div className="product-info-column">
             <div className="product-buybox">
-              <p className="eyebrow">{product.displayLabel ? (english ? (product.displayLabelEnglish ?? product.displayLabel) : product.displayLabel) : isIgrejinhaProduct ? t('Igrejinha de Trancoso · Cerâmica artesanal', 'Trancoso church · Ceramic piece') : t('Cerâmica artesanal', 'Ceramic piece')}</p>
+              <p className="eyebrow">{product.displayLabel ? (english ? (product.displayLabelEnglish ?? product.displayLabel) : product.displayLabel) : isIgrejinhaProduct ? t('Igrejinha de Trancoso · cerâmica', 'Trancoso church · Ceramic piece') : t('cerâmica', 'Ceramic piece')}</p>
               <h1 className="product-detail-title">{product.name}</h1>
 
               {consultation ? <p className="product-current-price">Preço sob consulta</p> : hasPromo ? (
