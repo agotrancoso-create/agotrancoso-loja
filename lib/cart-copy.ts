@@ -3,7 +3,7 @@ export const cartEnglish: Record<string, string> = {
   'Peças escolhidas por você.': 'Pieces you selected.',
   'Fechar sacola': 'Close bag',
   'Sua seleção está vazia.': 'Your bag is empty.',
-  'Explore a coleção e encontre algo para levar ou presentear.': 'Explore the collection and find something to keep or give as a gift.',
+  'Explore a coleção e encontre algo para levar ou decorar.': 'Explore the collection and find something in ceramic.',
   'Continuar comprando': 'Continue shopping',
   'Remover': 'Remove',
   'Para acompanhar': 'To complement your selection',
