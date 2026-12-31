@@ -4,7 +4,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: 'Agô Trancoso',
     short_name: 'Agô',
-    description: 'Cerâmica artesanal inspirada em Trancoso, disponível no Quadrado de Trancoso, Bahia.',
+    description: 'Cerâmica e decoração, disponível no Quadrado de Trancoso, Bahia.',
     start_url: '/',
     display: 'standalone',
     background_color: '#fbf5eb',
