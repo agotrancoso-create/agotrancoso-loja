@@ -1,7 +1,7 @@
 # Recuperar catálogo Meta / WhatsApp — Agô Trancoso
 
 ## Situação conhecida em 24/11/2026
-- Loja: https://www.agotrancoso.com.br
+- Loja: https://agotrancoso.vercel.app
 - Nome da marca de revenda: **Agô Trancoso**
 - Meta / Facebook: existem um perfil pessoal e 3 Páginas historicamente identificadas: **Agô Trancoso Artesanatos** e duas denominadas **Agô Trancoso**. Além disso, há vários portfólios empresariais e contas de anúncios; a proprietária informa que não usa parte deles.
 - **Página conectada ao Metricool (ativa; NÃO prova ser dona do catálogo):** identificador de página **1240894442449375**, conta no Metricool marca **5980613**. Verificar no Meta o nome e a propriedade dessa página, não assumir que qualquer página homônima é a correta.
@@ -15,14 +15,14 @@
 ## Feed de produtos preparado
 
 **URL de alimentação (CSV para Meta Commerce Manager):**
-https://www.agotrancoso.com.br/catalogo-meta.csv
+https://agotrancoso.vercel.app/catalogo-meta.csv
 
 **Arquivo fonte:**
 https://github.com/agotrancoso-create/agotrancoso-loja/blob/main/app/catalogo-meta.csv/route.ts
 
 O feed público gera **24 ofertas de 21 peças permitidas/recomendadas da seleção do site**, incluindo os 3 tamanhos de Rabo de Baleia e os 2 acabamentos de Sagrada Família. Há 22 produtos no site, mas **Cachimbo Decorativo em Cerâmica** foi intencionalmente retirado da alimentação Meta para evitar riscos de política contra acessórios de tabaco. A loja continua com o produto no site; isso NÃO autoriza mascarar sua natureza nem tentar contornar uma rejeição. As imagens são fotografias da loja, sem IA; duas principais usam recorte real em JPG por compatibilidade. Os preços de cada variação são próprios. A coluna `brand=Sem marca` representa peças sem fabricante/marca comercial fornecidos; não usar o nome Agô como fabricante. Verificar se a Meta aceita `identifier_exists=no` para esses itens.
 
-O endereço /catalogo-meta.csv é **gerado automaticamente pelo servidor Next.js a partir do catálogo e das variantes usadas no checkout**. Quando houver novo deploy do site, os novos preços e disponibilidade serão refletidos no feed (até 1h de cache), e a Meta precisa BUSCAR o link em agendamento diário. Não é estoque em tempo real nem cria catálogo por si só. **Fallback estático:** https://www.agotrancoso.com.br/meta/catalogo-ago.csv, com as mesmas 24 ofertas verificadas hoje.
+O endereço /catalogo-meta.csv é **gerado automaticamente pelo servidor Next.js a partir do catálogo e das variantes usadas no checkout**. Quando houver novo deploy do site, os novos preços e disponibilidade serão refletidos no feed (até 1h de cache), e a Meta precisa BUSCAR o link em agendamento diário. Não é estoque em tempo real nem cria catálogo por si só. **Fallback estático:** https://agotrancoso.vercel.app/meta/catalogo-ago.csv, com as mesmas 24 ofertas verificadas hoje.
 
 ## Auditoria técnica feita pelo ChatGPT (24/11/2026)
 
@@ -46,7 +46,7 @@ O endereço /catalogo-meta.csv é **gerado automaticamente pelo servidor Next.js
 2. Identificar qual portfólio é dono da página ativa **1240894442449375** e qual WABA/número está em uso no **WhatsApp Business da Agô**.
 3. Em https://business.facebook.com/commerce/ identificar catálogo existente apropriado (ou criar um novo somente se não houver um que possa ser usado), verificar a categoria “E-commerce” e o portfólio proprietário, e se existe conflito de catálogo duplicado.
 4. Garantir que **catálogo, página e conta WhatsApp Business** pertençam ao mesmo portfólio ou estejam vinculados com permissões suficientes. Resolver erro “catálogo não encontrado”. Consultar permissões administrativas antes de assumir que há acesso.
-5. Importar `https://www.agotrancoso.com.br/catalogo-meta.csv` como **feed de dados por URL**, preferencialmente programar atualização diária (sem duplicar ofertas/catálogos). Validar aprovação, imagens, preços, políticas e diagnósticos.
+5. Importar `https://agotrancoso.vercel.app/catalogo-meta.csv` como **feed de dados por URL**, preferencialmente programar atualização diária (sem duplicar ofertas/catálogos). Validar aprovação, imagens, preços, políticas e diagnósticos.
 6. O **Cachimbo Decorativo em Cerâmica foi excluído do feed Meta** por risco de enquadramento nas políticas de comércio sobre acessórios de tabaco. Não adicioná-lo manualmente ao catálogo nem tentar mascarar sua natureza. As demais peças continuam disponíveis no site.
 7. Em WhatsApp Manager, selecionar o WABA e **conectar** o catálogo ao número atual; confirmar o funcionamento no próprio WhatsApp Business e verificar a exibição pública. Não desvincular, migrar ou apagar o número sem consulta explícita.
 8. Depois da conexão funcionar, classificar ativos duplicados/inativos, sugerir quais deixar de usar. Antes de excluir qualquer coisa, confirmar que não contém o catálogo, WABA, histórico, cobranças, página principal ou outras permissões relevantes; **não apagar ativos cegamente**.
