@@ -5,10 +5,10 @@ import { SITE_DOMAIN } from '@/lib/config';
 
 export const metadata: Metadata = {
   title: { absolute: 'A Agô | Agô Trancoso' },
-  description: 'Conheça a Agô Trancoso, loja de cerâmica artesanal no Quadrado de Trancoso, e as referências de Trancoso, Bahia, presentes em parte do acervo.',
+  description: 'Conheça a Agô Trancoso, cerâmica e decoração no Quadrado de Trancoso, e as referências de Trancoso, Bahia, presentes em parte do acervo.',
   alternates: { canonical: '/nossa-essencia' },
-  openGraph: { title: 'A Agô | Agô Trancoso', description: 'Conheça a Agô Trancoso, loja de cerâmica artesanal no Quadrado de Trancoso, Bahia.', url: '/nossa-essencia', siteName: 'Agô Trancoso', locale: 'pt_BR', type: 'website', images: [{ url: '/nossa-essencia.jpg', width: 1800, height: 1800, alt: 'Peças de cerâmica da Agô Trancoso' }] },
-  twitter: { card: 'summary_large_image', title: 'A Agô | Agô Trancoso', description: 'Seleção de cerâmica artesanal disponível na Agô, no Quadrado de Trancoso.', images: ['/nossa-essencia.jpg'] },
+  openGraph: { title: 'A Agô | Agô Trancoso', description: 'Conheça a Agô Trancoso, cerâmica e decoração no Quadrado de Trancoso, Bahia.', url: '/nossa-essencia', siteName: 'Agô Trancoso', locale: 'pt_BR', type: 'website', images: [{ url: '/nossa-essencia.jpg', width: 1800, height: 1800, alt: 'Peças de cerâmica da Agô Trancoso' }] },
+  twitter: { card: 'summary_large_image', title: 'A Agô | Agô Trancoso', description: 'Peças em cerâmica disponível na Agô, no Quadrado de Trancoso.', images: ['/nossa-essencia.jpg'] },
 };
 
 export default function NossaEssenciaPage() {
@@ -31,7 +31,7 @@ export default function NossaEssenciaPage() {
             <p className="eyebrow">A Agô</p>
             <h1>O que vemos por aqui ganha outra forma.</h1>
             <div className="essencia-text">
-              <p>A Agô reúne uma seleção de peças em cerâmica artesanal, com referências de Trancoso e de outras expressões brasileiras.</p>
+              <p>A Agô apresenta peças em cerâmica, com referências de Trancoso e de outras expressões brasileiras.</p>
               <p>A igreja, as casas e as cores do Quadrado inspiram parte do acervo. Há também objetos para casa, símbolos de fé e outras referências brasileiras.</p>
               <p>Na loja e no site, você encontra as peças para conhecer, escolher e comprar.</p>
             </div>
@@ -41,7 +41,7 @@ export default function NossaEssenciaPage() {
             </div>
           </section>
           <div className="essencia-image">
-            <Image src="/nossa-essencia.jpg" alt="Seleção de peças em cerâmica disponível na Agô Trancoso" fill priority className="essencia-image-img" sizes="(max-width: 900px) 100vw, 50vw" quality={100} />
+            <Image src="/nossa-essencia.jpg" alt="Peças em cerâmica disponível na Agô Trancoso" fill priority className="essencia-image-img" sizes="(max-width: 900px) 100vw, 50vw" quality={100} />
           </div>
         </div>
       </div>
