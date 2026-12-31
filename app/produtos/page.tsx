@@ -8,15 +8,15 @@ export async function generateMetadata(): Promise<Metadata> {
   const english = await isEnglishRequest();
   if (english) {
     return {
-      title: { absolute: 'Trancoso Ceramics, Décor & Keepsakes | Agô Trancoso' },
-      description: 'Explore Agô Trancoso’s selection of ceramic church miniatures, home décor, devotional pieces and keepsakes, with international shipping quotes available.',
+      title: { absolute: 'Ceramics & Decor | Agô Trancoso' },
+      description: 'Explore ceramic pieces: ceramic church miniatures, home décor, devotional pieces and ceramic pieces, with international shipping quotes available.',
       alternates: {
         canonical: '/en/produtos',
         languages: { 'pt-BR': '/produtos', en: '/en/produtos', 'x-default': '/produtos' },
       },
       openGraph: {
-        title: 'Trancoso Ceramics, Décor & Keepsakes | Agô Trancoso',
-        description: 'Ceramic church miniatures, décor, devotional pieces and Trancoso keepsakes available online.',
+        title: 'Ceramics & Decor | Agô Trancoso',
+        description: 'Ceramic church miniatures, décor, devotional pieces and ceramic pieces available online.',
         url: '/en/produtos',
         siteName: 'Agô Trancoso',
         locale: 'en_US',
@@ -26,15 +26,15 @@ export async function generateMetadata(): Promise<Metadata> {
     };
   }
   return {
-    title: { absolute: 'Artesanato, Cerâmica e Decoração em Trancoso | Agô' },
-    description: 'Conheça a seleção da Agô Trancoso: igrejinhas do Quadrado, cerâmica artesanal, decoração, peças de fé e presentes disponíveis no Quadrado de Trancoso e online.',
+    title: { absolute: 'Cerâmica e Decoração em Trancoso | Agô' },
+    description: 'Conheça peças em cerâmica: igrejinhas do Quadrado, cerâmica, decoração, peças de fé e presentes disponíveis no Quadrado de Trancoso e online.',
     alternates: {
       canonical: '/produtos',
       languages: { 'pt-BR': '/produtos', en: '/en/produtos', 'x-default': '/produtos' },
     },
     openGraph: {
-      title: 'Artesanato, Cerâmica e Decoração em Trancoso | Agô',
-      description: 'Igrejinhas do Quadrado, cerâmica artesanal, decoração, fé e presentes selecionados pela Agô, no Quadrado de Trancoso e online.',
+      title: 'Cerâmica e Decoração em Trancoso | Agô',
+      description: 'Igrejinhas do Quadrado, cerâmica, decoração, fé e peças em cerâmica da Agô, no Quadrado de Trancoso e online.',
       url: '/produtos',
       siteName: 'Agô Trancoso',
       locale: 'pt_BR',
