@@ -50,7 +50,7 @@ export default function WhaleProductExperience({ product, images, productUrl }: 
       </div>
       <div className="product-info-column">
         <div className="product-buybox">
-          <p className="eyebrow">Cerâmica artesanal</p>
+          <p className="eyebrow">cerâmica</p>
           <h1 className="product-detail-title">{product.name}</h1>
           <p className="product-current-price" aria-live="polite">{money(selected.price)}</p>
           <p className="product-description">{product.description}</p>
