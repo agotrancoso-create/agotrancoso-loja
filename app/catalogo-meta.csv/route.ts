@@ -2,18 +2,18 @@ import { getCatalogOffers, getEffectivePrice } from '@/lib/products';
 import { ATTENTION_PRODUCT_ORDER } from '@/lib/merchandising';
 import { SITE_DOMAIN } from '@/lib/config';
 
-// Feed público: https://www.agotrancoso.com.br/catalogo-meta.csv
+// Feed público: https://agotrancoso.vercel.app/catalogo-meta.csv
 // Gerado a partir das mesmas fichas de produto e variantes usadas no checkout.
 // Atualiza com o deploy do site; a Meta deve buscar o link em intervalos regulares.
 // Omitimos "cachimbo" para evitar listagem de possível acessório de tabaco,
 // restrito pelas Políticas de Comércio da Meta/WhatsApp.
-// A Agô revende as peças; "Sem marca" NÃO atribui fabricação à loja.
+// Cerâmica e decoração.
 
 export const revalidate = 3600;
 
 const CATEGORIES: Record<string, string> = {
   igrejinhas: 'Igrejinhas e luminárias',
-  trancoso: 'Lembranças de Trancoso',
+  trancoso: 'Peças em cerâmica',
   decoracao: 'Decoração em cerâmica',
   'fe-devocao': 'Peças religiosas e devocionais',
   presentes: 'Presentes e acessórios',
