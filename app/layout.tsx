@@ -80,7 +80,7 @@ export const metadata: Metadata = {
   description: 'Cerâmica e decoração no Quadrado de Trancoso. Igrejinhas, cerâmicas, peças em cerâmica e peças em cerâmica pela Agô, com compra online e envio para todo o Brasil.',
   keywords: [
     'Agô Trancoso', 'igrejinha de Trancoso', 'Igreja de Trancoso', 'Igreja do Quadrado', 'Igreja de São João Batista Trancoso',
-    'cerâmica Trancoso', 'cerâmica Trancoso', 'artesanato Trancoso', 'peça em cerâmica de Trancoso', 'Quadrado de Trancoso', 'Bahia',
+    'cerâmica Trancoso', 'cerâmica Trancoso', 'cerâmica e decoração', 'peça em cerâmica de Trancoso', 'Quadrado de Trancoso', 'Bahia',
   ],
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 } },
   openGraph: {
@@ -111,7 +111,7 @@ const structuredData = {
       url: SITE_DOMAIN,
       logo: `${SITE_DOMAIN}/logo.png`,
       image: `${SITE_DOMAIN}${primarySearchImage}`,
-      description: 'Loja de decoração e peças em cerâmica no Quadrado de Trancoso, Bahia, que reúne e seleciona cerâmicas e peças ligadas a Trancoso e a outras referências brasileiras, com vendas online e envio internacional.',
+      description: 'Loja de decoração e peças em cerâmica no Quadrado de Trancoso, Bahia, que apresenta cerâmicas e peças ligadas a Trancoso e a outras referências brasileiras, com vendas online e envio internacional.',
       foundingDate: '2016',
       contactPoint: { '@type': 'ContactPoint', contactType: 'customer service', telephone: `+${WHATSAPP_NUMBER}`, url: `${SITE_DOMAIN}/contato`, availableLanguage: ['Portuguese', 'English'] },
       hasMerchantReturnPolicy: {
