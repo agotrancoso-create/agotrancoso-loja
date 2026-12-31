@@ -139,7 +139,7 @@ export default function CartDrawer() {
           {lines.length === 0 ? (
             <div className="cart-empty">
               <p>{t('Sua seleção está vazia.')}</p>
-              <span>{t('Explore a coleção e encontre algo para levar ou presentear.')}</span>
+              <span>{t('Explore a coleção e encontre algo para levar ou decorar.')}</span>
               <Link href={href('/produtos')} onClick={closeDrawer}>{t('Continuar comprando')}</Link>
             </div>
           ) : (
