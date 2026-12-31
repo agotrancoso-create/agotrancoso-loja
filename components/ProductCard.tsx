@@ -64,7 +64,7 @@ export default function ProductCard({ product, priority = false, listName = 'Col
           <Image src={image} alt={imageAlt} fill quality={100} priority={priority} sizes="(max-width: 900px) 46vw, (max-width: 1400px) 30vw, 424px" className="product-image product-image-primary" />
           {product.id === 'igreja-quadrado-gg' && <GGLampLightOverlay />}
           {hasPromo && <span className="product-badge">{english ? 'Sale' : 'Oferta'}</span>}
-          {!product.available && !product.displayOnly && <span className="product-badge">{english ? 'Unavailable' : 'Indisponível'}</span>}
+          {!product.available && (product.stock === 0 || !product.displayOnly) && <span className="product-badge">{english ? 'Sold out' : 'Esgotado'}</span>}
         </div>
 
         <div className="product-card-copy">
@@ -80,7 +80,7 @@ export default function ProductCard({ product, priority = false, listName = 'Col
 
       {hasFinishes ? <Link href={`${english ? '/en' : ''}/produtos/${product.id}`} className="product-add ago-premium-add ago-bag-cta">{english ? 'Choose finish' : 'Escolher acabamento'}</Link> : product.variants?.length ? <Link href={`${english ? '/en' : ''}/produtos/${product.id}`} className="product-add ago-premium-add ago-bag-cta">Escolher tamanho</Link> : product.displayOnly && !product.available && price > 0 ? <Link href={`${english ? '/en' : ''}/produtos/${product.id}`} className="product-add ago-premium-add ago-bag-cta">Consultar disponibilidade</Link> : product.available && (
         <button
-          type="button"
+          type="button" disabled={!product.available}
           onClick={() => {
             addItem(product.id);
             trackAddToCart(marketingItem);
@@ -91,7 +91,7 @@ export default function ProductCard({ product, priority = false, listName = 'Col
           aria-label={added ? (english ? `${name} is in your bag` : `${name} está na sacola`) : (english ? `Add to bag: ${name}` : `Adicionar à sacola: ${name}`)}
         >
           <span className="ago-bag-cta-icon"><CartIcon size={18} withPlus={!added} /></span>
-          <span>{english ? (added ? 'In bag' : 'Add to bag') : (added ? 'Na sacola' : 'Adicionar à sacola')}</span>
+          <span>{!product.available ? (english ? 'Sold out' : 'Esgotado') : english ? (added ? 'In bag' : 'Add to bag') : (added ? 'Na sacola' : 'Adicionar à sacola')}</span>
         </button>
       )}
     </article>
