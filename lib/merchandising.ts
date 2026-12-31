@@ -162,3 +162,36 @@ const RELATED_PRODUCTS: Record<string, string[]> = {
 export function getRelatedProductIds(productId: string): string[] {
   return RELATED_PRODUCTS[productId] ?? [];
 }
+// Ordem final definida pela Dandara em 31/12/2026: todas as igrejinhas
+// e casinhas no topo da página de produtos.
+(ATTENTION_PRODUCT_ORDER as unknown as string[]).splice(
+  0,
+  ATTENTION_PRODUCT_ORDER.length,
+  'igrejinha-luminaria-trancoso',
+  'casinha-luminaria',
+  'igreja-quadrado-p',
+  'igreja-quadrado-m',
+  'igreja-quadrado-gg',
+  'miniatura-quadrado-trancoso',
+  'ima-igrejinha-trancoso',
+  'casinha-colorida-nova',
+  'colar-igreja-quadrado',
+  'estatueta-iemanja',
+  'presepio-em-ceramica',
+  'sagrada-familia',
+  'nossa-senhora-aparecida',
+  'rabo-de-baleia',
+  'iemanja-manto-azul',
+  'cruzeiro-do-quadrado',
+  'casal-pretos-velhos',
+  'divino-espirito-santo',
+  'esfera-decorativa',
+  'terco-em-ceramica',
+  'cachimbo',
+  'colares-de-contas',
+  'congadeira',
+  'divino-ornamentado',
+  'mobile-trancoso',
+  'rosario-trancoso',
+  'nossa-senhora-grande',
+);
