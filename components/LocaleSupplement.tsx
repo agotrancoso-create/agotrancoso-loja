@@ -8,14 +8,14 @@ import { useEffect } from 'react';
 const exact: Record<string, string> = {
   ...accessibilityEnglish,
   'Faixa indicativa após a postagem, não consultada nos Correios. Confirme o prazo antes de comprar.': 'Indicative range after posting, not checked with Correios. Confirm the delivery time before ordering.',
-  'Hand-shaped ceramic pieces, since 2016 in the Quadrado.': 'Churches, little houses and keepsakes from the Quadrado.',
-  'A Agô reúne cerâmicas que carregam referências de Trancoso, para decorar, presentear e guardar uma lembrança especial.': 'Agô brings together ceramic pieces inspired by Trancoso, for decorating, gifting and keeping a special memory of the place.',
+  'Ceramic pieces, since 2016 in the Quadrado.': 'Churches, little houses and ceramic pieces from the Quadrado.',
+  'A Agô reúne cerâmicas que carregam referências de Trancoso, para decorar.': 'Agô brings together ceramic pieces inspired by Trancoso, for decorating.',
 
   'Sua seleção': 'Your selection',
   'Peças escolhidas por você.': 'Pieces you selected.',
   'Fechar sacola': 'Close bag',
   'Sua seleção está vazia.': 'Your bag is empty.',
-  'Explore a coleção e encontre algo para levar ou presentear.': 'Explore the collection and find something to keep or give as a gift.',
+  'Explore a coleção e encontre algo em cerâmica.': 'Explore the collection and find something in ceramic.',
   'Continuar comprando': 'Continue shopping',
   'Remover': 'Remove',
   'Para acompanhar': 'To complement your selection',
@@ -126,7 +126,7 @@ const exact: Record<string, string> = {
   'Ver localização': 'View location',
 
   'O que vemos por aqui ganha outra forma.': 'What we see here takes on another form.',
-  'A Agô reúne uma seleção de peças em cerâmica artesanal, com referências de Trancoso e de outras expressões brasileiras.': 'Agô brings together a selection of handmade ceramic pieces with references to Trancoso and other Brazilian expressions.',
+  'A Agô reúne uma seleção de peças em cerâmica em cerâmica, com referências de Trancoso e de outras expressões brasileiras.': 'Agô brings together a selection of ceramic ceramic pieces with references to Trancoso and other Brazilian expressions.',
   'A igreja, as casas e as cores do Quadrado inspiram parte do acervo. Há também objetos para casa, símbolos de fé e outras referências brasileiras.': 'The church, houses and colors of the Quadrado inspire part of the collection. You will also find home objects, symbols of faith and other Brazilian references.',
   'Na loja e no site, você encontra as peças para conhecer, escolher e comprar.': 'At the shop and on the site, you can discover, choose and buy the pieces.',
   'Visitar ou falar com a Agô': 'Visit or talk to Agô',
