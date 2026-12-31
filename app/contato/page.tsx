@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     siteName: 'Agô Trancoso',
     locale: 'pt_BR',
     type: 'website',
-    images: [{ url: '/nossa-essencia.jpg', width: 1800, height: 1800, alt: 'Cerâmica artesanal da Agô no Quadrado de Trancoso' }],
+    images: [{ url: '/nossa-essencia.jpg', width: 1800, height: 1800, alt: 'Cerâmica e decoração da Agô' }],
   },
   twitter: { card: 'summary_large_image', title: 'Contato | Agô Trancoso', description: 'Nossa banca no Quadrado e os canais oficiais da Agô.', images: ['/nossa-essencia.jpg'] },
 };
