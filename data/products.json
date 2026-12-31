@@ -256,9 +256,7 @@
         "/produtos/catalogo/divino-espirito-santo-2.jpg"
       ],
       "dimensions": "",
-      "available": true,
-      "stock": null,
-      "imageAlt": "Divino Espírito Santo para Pendurar"
+      "available": false,    "stock": 0,    "displayOnly": true,    "displayLabel": "Esgotado",    "displayLabelEnglish": "Sold out",    "imageAlt": "Divino Espírito Santo para Pendurar"
     },
     {
       "id": "terco-em-ceramica",
