@@ -79,7 +79,7 @@ export default function ImagensReligiosasPage() {
             <p className="eyebrow">Fé e devoção</p>
             <h1>Imagens religiosas e objetos de fé em cerâmica.</h1>
           </div>
-          <p>Uma seleção de peças com referências a diferentes tradições de fé e devoção: imagens, presépio, terços e rosários. Conheça cada peça pelas fotos e escolha para seu espaço ou para presentear.</p>
+          <p>Uma seleção de peças com referências a diferentes tradições de fé e devoção: imagens, presépio, terços e rosários. Conheça cada peça pelas fotos e escolha para seu espaço ou para decorar.</p>
         </header>
 
         <div className="product-grid catalog-grid commerce-first-grid" aria-label="Imagens e peças religiosas em cerâmica">
@@ -98,7 +98,7 @@ export default function ImagensReligiosasPage() {
         </section>
 
         <section className="catalog-buying-answer" aria-labelledby="atendimento-devocao">
-          <div><p className="eyebrow">Agô Trancoso</p><h2 id="atendimento-devocao">Peças selecionadas para decorar e presentear.</h2></div>
+          <div><p className="eyebrow">Agô Trancoso</p><h2 id="atendimento-devocao">Peças selecionadas para decorar e decorar.</h2></div>
           <div className="catalog-buying-answer-copy">
             <p>A Agô reúne objetos de cerâmica e decoração disponíveis em sua banca no Quadrado de Trancoso e no site, com envio para o Brasil. Se precisar de informações adicionais sobre uma peça, fale com a gente.</p>
             <div className="home-hero-actions">
