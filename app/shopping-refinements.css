@@ -338,3 +338,9 @@
   .product-page .product-description { font-size: .9rem; }
   .product-page .product-purchase { margin-top: 16px; }
 }
+/* Grade sem buracos: peças largas não deixam célula vazia ao lado
+   da peça anterior (ex.: ao lado do Rabo de Baleia). */
+.catalog-page .catalog-grid,
+.product-grid {
+  grid-auto-flow: dense !important;
+}
