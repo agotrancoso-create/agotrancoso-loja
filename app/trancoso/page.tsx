@@ -91,9 +91,9 @@ export default function TrancosoPage() {
         <header className="catalog-intro commerce-catalog-intro">
           <div>
             <p className="eyebrow">Trancoso · Bahia · Brasil</p>
-            <h1>Artesanato e cerâmica no coração de Trancoso.</h1>
+            <h1>Cerâmica e decoração.</h1>
           </div>
-          <p>A Agô reúne no Quadrado uma Peças em cerâmica inspirada nas cores, na arquitetura, na fé e nos símbolos que fazem parte de Trancoso.</p>
+          <p>Peças em cerâmica inspiradas nas cores, na arquitetura, na fé e nos símbolos que fazem parte de Trancoso.</p>
         </header>
 
         <section aria-labelledby="trancoso-pieces-title">
@@ -110,7 +110,7 @@ export default function TrancosoPage() {
           <div><p className="eyebrow">No coração da vila</p><h2 id="trancoso-quadrado-title">O Quadrado como inspiração.</h2></div>
           <div className="catalog-buying-answer-copy">
             <p>Entre as referências da coleção estão o Quadrado de Trancoso e a Igreja de São João Batista, também conhecida como Igrejinha de Trancoso ou Igreja do Quadrado. Elas aparecem em miniaturas, luminárias, presentes e outras peças de Cerâmica.</p>
-            <p>Quem procura artesanato, decoração ou uma peça em cerâmica de Trancoso pode conhecer as peças presencialmente no Quadrado. Para outras cidades do Brasil, a coleção também está disponível para compra online.</p>
+            <p>Quem procura peças em cerâmica pode conhecer as peças presencialmente no Quadrado. Para outras cidades do Brasil, a coleção também está disponível para compra online.</p>
             <div className="home-hero-actions">
               <Link href="/igrejinha-de-trancoso" className="text-link">Ver Igrejinhas de Trancoso <span aria-hidden="true">↗</span></Link>
               <Link href="/artesanato-em-trancoso" className="text-link">Cerâmica e decoração ↗</Link>
