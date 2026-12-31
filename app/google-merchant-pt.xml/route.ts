@@ -42,13 +42,13 @@ function googleProductCategory(product: { id: string; category: string }) {
 
 function productType(category: string) {
   const labels: Record<string, string> = {
-    igrejinhas: 'Artesanato > Cerâmica > Igrejinhas de Trancoso',
-    trancoso: 'Artesanato > Cerâmica > Lembranças de Trancoso',
+    igrejinhas: 'Cerâmica e decoração > Igrejinhas',
+    trancoso: 'Cerâmica e decoração > Peças em cerâmica',
     decoracao: 'Casa e decoração > Cerâmica',
     'fe-devocao': 'Fé e devoção > Cerâmica',
-    presentes: 'Presentes > Lembranças de Trancoso',
+    presentes: 'Cerâmica e decoração > Peças em cerâmica',
   };
-  return labels[category] ?? 'Artesanato > Cerâmica';
+  return labels[category] ?? 'Cerâmica e decoração';
 }
 
 function measurementTags(id: string) {
@@ -125,7 +125,7 @@ export async function GET() {
   <channel>
     <title>Agô Trancoso — Internacional Português</title>
     <link>${escapeXml(SITE_DOMAIN)}</link>
-    <description>Peças de cerâmica, lembranças de Trancoso, decoração e itens de devoção com compra online e envio internacional.</description>
+    <description>Peças de cerâmica, peça em cerâmicas de Trancoso, decoração e itens de devoção com compra online e envio internacional.</description>
     ${items}
   </channel>
 </rss>`;
