@@ -146,7 +146,7 @@ export default function IgrejinhaDeTrancosoPage() {
           <p className="eyebrow">Um símbolo do Quadrado</p>
           <h2 id="igreja-quadrado-contexto">A Igreja de São João Batista como inspiração.</h2>
           <p className="product-description">A Igreja de São João Batista, conhecida como Igreja do Quadrado ou Igrejinha de Trancoso, é um dos marcos mais reconhecidos do centro histórico de Trancoso. As peças reunidas aqui levam essa fachada para miniaturas, luminária, ímã e colar de cerâmica.</p>
-          <p className="product-description">Para quem procura uma lembrança de Trancoso, um presente ou uma peça de decoração, a compra pode ser feita diretamente pelo site. Quem estiver na vila também pode ver as peças presencialmente na Agô, no Quadrado de Trancoso.</p>
+          <p className="product-description">Para quem procura uma peça em cerâmica de Trancoso, um presente ou uma peça de decoração, a compra pode ser feita diretamente pelo site. Quem estiver na vila também pode ver as peças presencialmente na Agô, no Quadrado de Trancoso.</p>
           <div className="home-hero-actions">
             <Link href="/contato" className="text-link">Como visitar a Agô <span aria-hidden="true">↗</span></Link>
             <Link href="/produtos" className="text-link">Ver toda a coleção <span aria-hidden="true">↗</span></Link>
