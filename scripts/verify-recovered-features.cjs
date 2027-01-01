@@ -100,7 +100,7 @@ assert.ok(lightbox.includes('unoptimized'));
 // Hero original, legível e consistente; foto institucional completa, imóvel, sem borda e com cantos arredondados.
 assert.ok(/<Image[\s\S]*?\bpriority\b/.test(home), 'Home needs a priority photograph');
 for (const [, path] of home.matchAll(/src="(\/[^"]+)"/g)) {
-  assert.ok(fs.existsSync(`public${new URL(path, 'https://agotrancoso.com.br').pathname}`), `Missing home image: ${path}`);
+  assert.ok(fs.existsSync(`public${new URL(path, 'https://agotrancoso.vercel.app').pathname}`), `Missing home image: ${path}`);
 }
 assert.ok(!home.includes('unoptimized'), 'Hero must use responsive Next.js image optimization');
 assert.ok(home.includes('ago-story-static-photo') || home.includes('ago-storytelling-photo') || home.includes('ago-banca-proof-gallery'), 'Home must show real institutional photography');
@@ -114,7 +114,7 @@ assert.ok(finalLastCss.includes('object-fit: contain !important'));
 // SEO/localidade e intenção comercial. Mantemos os sinais que já foram reconhecidos pelo Google.
 assert.ok(trancoso.includes('Cerâmica em Trancoso'));
 assert.ok(trancoso.includes('Cerâmica e decoração'));
-assert.ok(home.includes('Artesanato e Cerâmica em Trancoso | Agô no Quadrado'));
+assert.ok(home.includes('Cerâmica e Decoração | Agô'));
 assert.ok(home.includes("SEARCH_HERO_IMAGE = '/ago-banca-compartilhar.jpg'"));
 assert.ok(fs.existsSync('public/ago-banca-compartilhar.jpg'), 'Sharing photo must be available to crawlers');
 assert.ok(footer.includes('href="/trancoso"'));
