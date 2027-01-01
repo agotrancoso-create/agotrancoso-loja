@@ -199,9 +199,9 @@ function productType(category: string) {
     trancoso: 'Cerâmica e decoração > Trancoso',
     decoracao: 'Casa e decoração > cerâmica',
     'fe-devocao': 'Fé e devoção > cerâmica',
-    presentes: 'Presentes > Artesanato de Trancoso',
+    presentes: 'Cerâmica e decoração > Peças em cerâmica',
   };
-  return labels[category] ?? 'Artesanato > cerâmica';
+  return labels[category] ?? 'Cerâmica e decoração';
 }
 
 function googleProductCategory(product: { id: string; category: string }) {
