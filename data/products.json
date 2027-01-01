@@ -32,7 +32,8 @@
       "currency": "BRL",
       "category": "igrejinhas",
       "images": [
-        "/produtos/igreja-quadrado-p.jpg",
+        "/produtos/catalogo/igreja-quadrado-p-capa.jpg",
+                "/produtos/igreja-quadrado-p.jpg",
         "/produtos/catalogo/igreja-quadrado-p-2.jpg"
       ],
       "dimensions": "",
