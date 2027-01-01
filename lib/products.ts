@@ -7,7 +7,8 @@ const RECOVERED_PRODUCT_GALLERIES: Record<string, string[]> = {
   // A Igrejinha Luminária menor usa a nova fotografia frontal aprovada,
   // sem reutilizar a antiga imagem da luminária por associação histórica.
   'igreja-quadrado-p': [
-    '/produtos/igrejinha-luminaria-trancoso.jpg',
+    '/produtos/catalogo/igreja-quadrado-p-capa.jpg',
+        '/produtos/igrejinha-luminaria-trancoso.jpg',
     '/produtos/catalogo/igreja-quadrado-p-2.jpg',
   ],
   'igrejinha-luminaria-trancoso': [
