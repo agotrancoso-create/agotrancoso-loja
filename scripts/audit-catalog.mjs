@@ -14,7 +14,7 @@ const RETIRED_MINIATURA_IMAGES = new Set([
 ]);
 
 const EXPECTED_COVER_IMAGES = new Map([
-  ['igreja-quadrado-p', '/produtos/igreja-quadrado-p.jpg'],
+  ['igreja-quadrado-p', '/produtos/catalogo/igreja-quadrado-p-capa.jpg'],
   ['igrejinha-luminaria-trancoso', '/produtos/catalogo/igrejinha-luminaria-frontal-960-lossless.webp'],
 ]);
 
