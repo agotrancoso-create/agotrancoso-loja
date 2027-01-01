@@ -114,7 +114,7 @@ assert.ok(finalLastCss.includes('object-fit: contain !important'));
 // SEO/localidade e intenção comercial. Mantemos os sinais que já foram reconhecidos pelo Google.
 assert.ok(trancoso.includes('Cerâmica em Trancoso'));
 assert.ok(trancoso.includes('Cerâmica e decoração'));
-assert.ok(home.includes('Cerâmica e Decoração | Agô'));
+assert.ok(home.includes('Cerâmica e Decoração em Trancoso | Agô no Quadrado'));
 assert.ok(home.includes("SEARCH_HERO_IMAGE = '/ago-banca-compartilhar.jpg'"));
 assert.ok(fs.existsSync('public/ago-banca-compartilhar.jpg'), 'Sharing photo must be available to crawlers');
 assert.ok(footer.includes('href="/trancoso"'));
