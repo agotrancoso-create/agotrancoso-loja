@@ -65,7 +65,8 @@ const ATTENTION_IMAGE_ORDER: Record<string, string[]> = {
     '/produtos/catalogo/rabo-de-baleia-p.jpg',
   ],
   'igreja-quadrado-p': [
-    '/produtos/catalogo/igreja-quadrado-p-2.jpg',
+    '/produtos/catalogo/igreja-quadrado-p-capa.jpg',
+        '/produtos/catalogo/igreja-quadrado-p-2.jpg',
     '/produtos/igrejinha-luminaria-trancoso.jpg',
   ],
   'igrejinha-luminaria-trancoso': [
