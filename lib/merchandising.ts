@@ -1,6 +1,6 @@
 import { Product } from './types';
 
-// Curadoria editorial da coleção: reconhecimento de Trancoso, contraste de silhuetas
+// Peças escolhidas com carinho para a coleção: reconhecimento de Trancoso, contraste de silhuetas
 // e cores, com ordem consolidada pelo consenso das quatro avaliações visuais de IA.
 // É uma heurística editorial, não medição de atenção nem dado de conversão.
 export const ATTENTION_PRODUCT_ORDER = [
@@ -43,7 +43,7 @@ export function sortProductsByAttention<T extends Product>(products: T[]): T[] {
 }
 
 /**
- * Curadoria fotográfica da vitrine.
+ * Fotos escolhidas com carinho para a vitrine.
  * A primeira imagem de cada lista é a capa aprovada para a vitrine.
  *
  * Os nomes históricos de alguns arquivos não descrevem a peça fotografada.
