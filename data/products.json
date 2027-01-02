@@ -294,7 +294,7 @@
     {
       "id": "esfera-decorativa",
       "name": "Esfera Decorativa e Incensário",
-      "description": "Esfera de cerâmica com desenhos florais claros sobre superfície em tom terroso. Para compor mesas, aparadores e estantes, sozinha ou junto a outras peças de decoração.",
+      "description": "Esfera decorativa e incensário em cerâmica de tom terroso, com desenhos florais claros. Decora e também serve como incensário. Para compor mesas, aparadores e estantes, sozinha ou junto a outras peças de decoração.",
       "price": 120,
       "promotionalPrice": null,
       "currency": "BRL",
@@ -306,7 +306,7 @@
       "dimensions": "",
       "available": true,
       "stock": null,
-      "imageAlt": "Esfera Decorativa"
+      "imageAlt": "Esfera decorativa e incensário em cerâmica terracota"
     },
     {
       "id": "colar-igreja-quadrado",
