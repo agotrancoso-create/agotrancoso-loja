@@ -99,7 +99,7 @@ const PRODUCT_SEO: Record<string, { title: string; description: string }> = {
   },
   'esfera-decorativa': {
     title: 'Esfera Decorativa e Incensário em Cerâmica | Agô Trancoso',
-    description: 'Esfera decorativa de cerâmica em tom terroso com desenhos florais claros, para mesas, aparadores e estantes.',
+    description: 'Esfera decorativa e incensário em cerâmica de tom terroso, com desenhos florais claros. Decora e também serve como incensário, para mesas, aparadores e estantes.',
   },
   'colar-igreja-quadrado': {
     title: 'Colar da Igrejinha do Quadrado de Trancoso em Cerâmica | Agô',
