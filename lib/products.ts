@@ -45,7 +45,7 @@ const RECOVERED_PRODUCT_GALLERIES: Record<string, string[]> = {
 
 const PRODUCT_NAME_CORRECTIONS: Record<string, string> = {
   'miniatura-quadrado-trancoso': 'Miniatura do Quadrado de Trancoso para Pendurar',
-  'igreja-quadrado-gg': 'Igreja do Quadrado (GG) — Luminária',
+  'igreja-quadrado-gg': 'Igreja do Quadrado (GG) Luminária',
 };
 
 const PRODUCT_IMAGE_ALT_CORRECTIONS: Record<string, string> = {
