@@ -73,8 +73,8 @@ const SHOPPING_COPY: Record<string, { title: string; description: string }> = {
     description: 'Rosário de contas de cerâmica com medalhão que representa a Igreja do Quadrado de Trancoso, unindo devoção e uma referência da vila.',
   },
   'esfera-decorativa': {
-    title: 'Esfera Decorativa em Cerâmica Terracota | Agô Trancoso',
-    description: 'Esfera decorativa em cerâmica de tom terroso com desenhos florais claros. Para compor mesas, aparadores e estantes, sozinha ou com outras peças.',
+    title: 'Esfera Decorativa e Incensário em Cerâmica | Agô Trancoso',
+    description: 'Esfera decorativa e incensário em cerâmica de tom terroso, com desenhos florais claros. Decora e também serve como incensário. Para compor mesas, aparadores e estantes, sozinha ou com outras peças.',
   },
   'colar-igreja-quadrado': {
     title: 'Colar da Igrejinha do Quadrado de Trancoso em Cerâmica | Agô',
@@ -115,7 +115,7 @@ const SHOPPING_SHORT_TITLES: Record<string, string> = {
   'divino-espirito-santo': 'Divino Espírito Santo em Cerâmica',
   'terco-em-ceramica': 'Terço em Cerâmica',
   'rosario-trancoso': 'Rosário Trancoso em Cerâmica',
-  'esfera-decorativa': 'Esfera Decorativa em Cerâmica',
+  'esfera-decorativa': 'Esfera Decorativa e Incensário em Cerâmica',
   'colar-igreja-quadrado': 'Colar da Igreja do Quadrado',
   'ima-igrejinha-trancoso': 'Ímã da Igrejinha de Trancoso',
   'rabo-de-baleia': 'Rabo de Baleia em Cerâmica',
@@ -140,7 +140,7 @@ const SHOPPING_HIGHLIGHTS: Record<string, string[]> = {
   'divino-espirito-santo': ['Peça circular em cerâmica com pomba em relevo.', 'Feita para pendurar em paredes internas.'],
   'terco-em-ceramica': ['Terço com contas brancas de cerâmica.', 'Cruz na extremidade para momentos de oração e devoção.'],
   'rosario-trancoso': ['Rosário com contas de cerâmica.', 'Medalhão com referência à Igreja do Quadrado de Trancoso.'],
-  'esfera-decorativa': ['Esfera decorativa em cerâmica de tom terroso.', 'Desenhos florais claros para mesas, aparadores e estantes.'],
+  'esfera-decorativa': ['Esfera Decorativa e Incensário em Cerâmica de tom terroso.', 'Desenhos florais claros para mesas, aparadores e estantes.'],
   'colar-igreja-quadrado': ['Pingente em cerâmica inspirado na Igreja do Quadrado.', 'Peça de cerâmica de Trancoso para usar no dia a dia.'],
   'ima-igrejinha-trancoso': ['Ímã em cerâmica da Igrejinha do Quadrado de Trancoso.', 'Peça pequena de cerâmica, fácil de apoiar.'],
   'rabo-de-baleia': ['Escultura decorativa em cerâmica em forma de cauda de baleia.', 'Tamanhos P, M e G com 10, 12 e 16 cm de altura.'],
@@ -307,7 +307,7 @@ export async function GET() {
   <channel>
     <title>Agô Trancoso</title>
     <link>${escapeXml(SITE_DOMAIN)}</link>
-    <description>Peças de cerâmica e decoração da Agô, no Quadrado de Trancoso.</description>
+    <description>Igrejinhas de Trancoso em cerâmica e artesanato no Quadrado, com peças para a casa, fé e coleção da Agô.</description>
     ${items}
   </channel>
 </rss>`;
