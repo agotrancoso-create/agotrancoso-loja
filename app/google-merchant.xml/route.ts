@@ -14,7 +14,7 @@ const SHOPPING_COPY: Record<string, { title: string; description: string }> = {
   },
   'igreja-quadrado-m': {
     title: 'Igrejinha do Quadrado de Trancoso M em Cerâmica | Agô',
-    description: 'Miniatura em cerâmica da Igreja de São João Batista, no Quadrado de Trancoso, tamanho M. A peça traz a fachada da igrejinha como referência visual da vila e pode ser usada em prateleiras, nichos, aparadores ou como presente ligado a Trancoso.',
+    description: 'Miniatura em cerâmica da Igreja de São João Batista, no Quadrado de Trancoso, tamanho M. A peça traz a fachada da igrejinha como referência visual da vila e pode ser usada em prateleiras, nichos, aparadores ou para guardar de lembrança de Trancoso.',
   },
   'igreja-quadrado-gg': {
     title: 'Igreja do Quadrado de Trancoso GG, Luminária em Cerâmica | Agô',
@@ -307,7 +307,7 @@ export async function GET() {
   <channel>
     <title>Agô Trancoso</title>
     <link>${escapeXml(SITE_DOMAIN)}</link>
-    <description>cerâmica, Igrejinhas do Quadrado e peças em cerâmica de Trancoso disponíveis na Agô Trancoso.</description>
+    <description>Peças de cerâmica e decoração da Agô, no Quadrado de Trancoso.</description>
     ${items}
   </channel>
 </rss>`;
