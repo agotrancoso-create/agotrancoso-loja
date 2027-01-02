@@ -104,7 +104,7 @@ export function getProductById(id: string): Product | undefined {
   return {
     ...family,
     id,
-    name: `Sagrada Família em Cerâmica — ${finish.name}`,
+    name: `Sagrada Família em Cerâmica, ${finish.name}`,
     description: `Sagrada Família em cerâmica no acabamento ${finish.name.toLowerCase()}, com José, Maria e o Menino Jesus.${finish.id === 'colorida' ? ' A alça no verso permite pendurar a peça na parede.' : ''}`,
     price: finish.price,
     promotionalPrice: null,
