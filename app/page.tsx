@@ -26,12 +26,12 @@ export async function generateMetadata(): Promise<Metadata> {
     };
   }
   return {
-    title:{absolute:'Igrejinhas de Trancoso em Cerâmica | Agô no Quadrado'},
+    title:{absolute:'Cerâmica e Decoração em Trancoso | Agô no Quadrado'},
     description:'Artesanato em Trancoso com igrejinhas da igreja do Quadrado em cerâmica, luminárias e outras peças da Agô. Compre online ou visite a loja no Quadrado.',
     alternates:{canonical:'/',languages:{'pt-BR':'/',en:'/en','x-default':'/'}},
     robots:{index:true,follow:true,googleBot:{index:true,follow:true,'max-image-preview':'large','max-snippet':-1,'max-video-preview':-1}},
-    openGraph:{title:'Igrejinhas de Trancoso em Cerâmica | Agô no Quadrado',description:'Igrejinhas de Trancoso em cerâmica e outras peças da Agô, online e no Quadrado.',url:'/',siteName:'Agô Trancoso',locale:'pt_BR',type:'website',images:[{url:SEARCH_HERO_IMAGE,width:1000,height:1250,alt:'Casinhas e igrejinhas na banca da Agô, com a Igreja do Quadrado de Trancoso ao fundo'}]},
-    twitter:{card:'summary_large_image',title:'Igrejinhas de Trancoso em Cerâmica | Agô',description:'Igrejinhas de Trancoso em cerâmica e outras peças da Agô, online e no Quadrado.',images:[SEARCH_HERO_IMAGE]},
+    openGraph:{title:'Cerâmica e Decoração em Trancoso | Agô no Quadrado',description:'Igrejinhas de Trancoso em cerâmica e outras peças da Agô, online e no Quadrado.',url:'/',siteName:'Agô Trancoso',locale:'pt_BR',type:'website',images:[{url:SEARCH_HERO_IMAGE,width:1000,height:1250,alt:'Casinhas e igrejinhas na banca da Agô, com a Igreja do Quadrado de Trancoso ao fundo'}]},
+    twitter:{card:'summary_large_image',title:'Cerâmica e Decoração em Trancoso | Agô',description:'Igrejinhas de Trancoso em cerâmica e outras peças da Agô, online e no Quadrado.',images:[SEARCH_HERO_IMAGE]},
   };
 }
 const mapsUrl='https://www.google.com/maps/place/Ag%C3%B4+Trancoso/@-16.5895579,-39.0958675,17z/data=!3m1!4b1!4m6!3m5!1s0x7369d0ea9a6df93a:0xe2f24a89022d4d4f!8m2!3d-16.5895579!4d-39.0958675!16s%2Fg%2F11zfrzkcvk?entry=ttu';
