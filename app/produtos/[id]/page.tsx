@@ -98,7 +98,7 @@ const PRODUCT_SEO: Record<string, { title: string; description: string }> = {
     description: 'Rosário de contas de cerâmica com medalhão da Igreja do Quadrado de Trancoso, unindo devoção e peça em cerâmica da vila.',
   },
   'esfera-decorativa': {
-    title: 'Esfera Decorativa em Cerâmica Terracota | Agô Trancoso',
+    title: 'Esfera Decorativa e Incensário em Cerâmica | Agô Trancoso',
     description: 'Esfera decorativa de cerâmica em tom terroso com desenhos florais claros, para mesas, aparadores e estantes.',
   },
   'colar-igreja-quadrado': {
