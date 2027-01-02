@@ -26,15 +26,15 @@ export async function generateMetadata(): Promise<Metadata> {
     };
   }
   return {
-    title: { absolute: 'Cerâmica e Decoração em Trancoso | Agô' },
-    description: 'Conheça peças em cerâmica: igrejinhas do Quadrado, cerâmica, decoração, peças de fé e presentes disponíveis no Quadrado de Trancoso e online.',
+    title: { absolute: 'Artesanato em Trancoso, Igrejinhas e Cerâmica | Agô' },
+    description: 'Artesanato em Trancoso com igrejinhas do Quadrado em cerâmica, peças para a casa, fé e coleção, no Quadrado e online.',
     alternates: {
       canonical: '/produtos',
       languages: { 'pt-BR': '/produtos', en: '/en/produtos', 'x-default': '/produtos' },
     },
     openGraph: {
-      title: 'Cerâmica e Decoração em Trancoso | Agô',
-      description: 'Igrejinhas do Quadrado, cerâmica, decoração, fé e peças em cerâmica da Agô, no Quadrado de Trancoso e online.',
+      title: 'Artesanato em Trancoso, Igrejinhas e Cerâmica | Agô',
+      description: 'Igrejinhas de Trancoso em cerâmica e peças para a casa, fé e coleção da Agô, no Quadrado e online.',
       url: '/produtos',
       siteName: 'Agô Trancoso',
       locale: 'pt_BR',
