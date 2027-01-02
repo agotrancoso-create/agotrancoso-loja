@@ -38,7 +38,7 @@ export const cartEnglish: Record<string, string> = {
   'Divino Espírito Santo para Pendurar': 'Hanging Holy Spirit Plaque',
   'Terço em Cerâmica': 'Ceramic Rosary',
   'Rosário Trancoso em Cerâmica': 'Trancoso Ceramic Rosary',
-  'Esfera Decorativa': 'Decorative Ceramic Sphere',
+  'Esfera Decorativa e Incensário': 'Decorative Sphere and Incense Holder',
   'Colar da Igreja do Quadrado': 'Quadrado Church Necklace',
   'Ímã da Igrejinha de Trancoso': 'Trancoso Church Magnet',
   'Iemanjá de Manto Azul': 'Iemanjá with Blue Mantle',
