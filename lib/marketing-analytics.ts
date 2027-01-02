@@ -143,7 +143,7 @@ function track(event: string, ecommerce?: Record<string, unknown>) {
     else if (event === 'contact') pinterestTrack('Contact');
   }
 
-  if (typeof window.fbq === 'function') {
+  {     let metaAttempts = 0;     const sendMetaEvent = () => {       if (!['view_item', 'add_to_cart', 'begin_checkout', 'purchase', 'contact'].includes(event)) return;       if (readPrivacyConsent() !== 'all') return;       if (typeof window.fbq !== 'function') {         metaAttempts += 1;         if (metaAttempts < 40) window.setTimeout(sendMetaEvent, 250);         return;       }
     const { payload, items, contents } = metaPayload(ecommerce);
     // A parent product page uses item_group_id; concrete cart/checkout items use id.
     const groupView = event === 'view_item' && items.length === 1 &&
@@ -160,7 +160,7 @@ function track(event: string, ecommerce?: Record<string, unknown>) {
     else if (event === 'add_to_cart') window.fbq('track', 'AddToCart', shared);
     else if (event === 'begin_checkout') window.fbq('track', 'InitiateCheckout', { ...shared, num_items: items.reduce((sum, item) => sum + Number(item.quantity || 0), 0) });
     else if (event === 'purchase') window.fbq('track', 'Purchase', shared, { eventID: String(payload.transaction_id || '') });
-    else if (event === 'contact') window.fbq('track', 'Contact', payload);
+    else if (event === 'contact') window.fbq('track', 'Contact', payload); }; sendMetaEvent();
   }
 }
 
