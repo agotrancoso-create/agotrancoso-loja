@@ -78,11 +78,11 @@ const SHOPPING_COPY: Record<string, { title: string; description: string }> = {
   },
   'colar-igreja-quadrado': {
     title: 'Colar da Igrejinha do Quadrado de Trancoso em Cerâmica | Agô',
-    description: 'Colar com pingente em cerâmica inspirado na Igreja de São João Batista, no Quadrado de Trancoso. peça em cerâmica da vila para usar ou decorar.',
+    description: 'Colar com pingente em cerâmica inspirado na Igreja de São João Batista, no Quadrado de Trancoso. peça em cerâmica da vila para usar no dia a dia.',
   },
   'ima-igrejinha-trancoso': {
     title: 'Ímã da Igrejinha do Quadrado de Trancoso em Cerâmica | Agô',
-    description: 'Ímã em cerâmica com a fachada da Igreja de São João Batista, a Igrejinha do Quadrado de Trancoso. Pequena peça em cerâmica para usar ou decorar.',
+    description: 'Ímã em cerâmica com a fachada da Igreja de São João Batista, a Igrejinha do Quadrado de Trancoso. Pequena peça em cerâmica para usar no dia a dia.',
   },
   'rabo-de-baleia': {
     title: 'Rabo de Baleia Decorativo em Cerâmica P, M e G | Agô Trancoso',
@@ -124,7 +124,7 @@ const SHOPPING_SHORT_TITLES: Record<string, string> = {
 };
 
 const SHOPPING_HIGHLIGHTS: Record<string, string[]> = {
-  'igreja-quadrado-p': ['Miniatura em cerâmica da Igrejinha do Quadrado de Trancoso.', 'Tamanho P para apoiar na decoração ou decorar.'],
+  'igreja-quadrado-p': ['Miniatura em cerâmica da Igrejinha do Quadrado de Trancoso.', 'Tamanho P, para apoiar onde você quiser.'],
   'igreja-quadrado-m': ['Miniatura em cerâmica da Igrejinha do Quadrado de Trancoso.', 'Tamanho M para prateleiras, aparadores e nichos.'],
   'igreja-quadrado-gg': ['Escultura em cerâmica com 16 cm de altura e 23 cm de largura.', 'Também funciona como luminária decorativa.'],
   'igrejinha-luminaria-trancoso': ['Luminária em cerâmica com 6,5 cm de altura e 7,5 cm de largura.', 'Pode receber vela LED ou vela pequena no interior.'],
@@ -141,8 +141,8 @@ const SHOPPING_HIGHLIGHTS: Record<string, string[]> = {
   'terco-em-ceramica': ['Terço com contas brancas de cerâmica.', 'Cruz na extremidade para momentos de oração e devoção.'],
   'rosario-trancoso': ['Rosário com contas de cerâmica.', 'Medalhão com referência à Igreja do Quadrado de Trancoso.'],
   'esfera-decorativa': ['Esfera decorativa em cerâmica de tom terroso.', 'Desenhos florais claros para mesas, aparadores e estantes.'],
-  'colar-igreja-quadrado': ['Pingente em cerâmica inspirado na Igreja do Quadrado.', 'peça em cerâmica de Trancoso para usar ou decorar.'],
-  'ima-igrejinha-trancoso': ['Ímã em cerâmica da Igrejinha do Quadrado de Trancoso.', 'peça em cerâmica compacta para decorar.'],
+  'colar-igreja-quadrado': ['Pingente em cerâmica inspirado na Igreja do Quadrado.', 'Peça de cerâmica de Trancoso para usar no dia a dia.'],
+  'ima-igrejinha-trancoso': ['Ímã em cerâmica da Igrejinha do Quadrado de Trancoso.', 'Peça pequena de cerâmica, fácil de apoiar.'],
   'rabo-de-baleia': ['Escultura decorativa em cerâmica em forma de cauda de baleia.', 'Tamanhos P, M e G com 10, 12 e 16 cm de altura.'],
   'sagrada-familia': ['Sagrada Família em cerâmica com José, Maria e Menino Jesus.', 'Disponível nos acabamentos colorido e dourado.'],
   'cachimbo': ['Peça decorativa em cerâmica terracota.', 'Mede 10 cm de comprimento.'],
