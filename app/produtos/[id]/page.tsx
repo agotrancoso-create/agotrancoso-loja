@@ -42,7 +42,7 @@ const PRODUCT_SEO: Record<string, { title: string; description: string }> = {
     description: 'Igrejinha do Quadrado de Trancoso em cerâmica tamanho M, inspirada na Igreja de São João Batista. Disponível na Agô Trancoso.',
   },
   'igreja-quadrado-gg': {
-    title: 'Igreja do Quadrado de Trancoso GG — Luminária em Cerâmica | Agô',
+    title: 'Igreja do Quadrado de Trancoso GG, Luminária em Cerâmica | Agô',
     description: 'Escultura em cerâmica da Igreja do Quadrado de Trancoso na versão GG, que também funciona como luminária. Disponível na Agô Trancoso.',
   },
   'igrejinha-luminaria-trancoso': {
