@@ -17,7 +17,7 @@ const SHOPPING_COPY: Record<string, { title: string; description: string }> = {
     description: 'Miniatura em cerâmica da Igreja de São João Batista, no Quadrado de Trancoso, tamanho M. A peça traz a fachada da igrejinha como referência visual da vila e pode ser usada em prateleiras, nichos, aparadores ou como presente ligado a Trancoso.',
   },
   'igreja-quadrado-gg': {
-    title: 'Igreja do Quadrado de Trancoso GG — Luminária em Cerâmica | Agô',
+    title: 'Igreja do Quadrado de Trancoso GG, Luminária em Cerâmica | Agô',
     description: 'Escultura em cerâmica da Igreja de São João Batista, no Quadrado de Trancoso, na versão GG. Mede 16 cm de altura e 23 cm de largura e também funciona como luminária, unindo a referência da igrejinha a uma peça de decoração e iluminação.',
   },
   'igrejinha-luminaria-trancoso': {
