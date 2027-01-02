@@ -43,7 +43,7 @@ const exact: Record<string, string> = {
   'Peças em cerâmica.': 'Ceramic pieces.',
   'Desde 2016, a Agô transforma formas, cores e símbolos de Trancoso em cerâmica para decorar, decorar e guardar uma lembrança do lugar.': 'Since 2016, Agô has turned the shapes, colors and symbols of Trancoso into ceramic pieces for decorating, gifting and keeping a memory of the place.',
   'Decorar': 'Decorate',
-  'decorar': 'Give as a gift',
+  'Presentear': 'Give as a gift',
   'Guardar Trancoso': 'Keep a piece of Trancoso',
   'Conhecer a Agô': 'Meet Agô',
   'Compra simples': 'Simple purchase',
