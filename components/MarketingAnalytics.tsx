@@ -1,6 +1,5 @@
 'use client';
 
-import Script from 'next/script';
 import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
 import { CONSENT_EVENT, readPrivacyConsent } from '@/lib/privacy-consent';
@@ -42,33 +41,32 @@ export default function MarketingAnalytics() {
       sendGaPageView();
     }
 
-    if (META_PIXEL_ID) {
-      if (firstMetaPageView.current) firstMetaPageView.current = false;
-      else {
-        let attempts = 0;
-        const sendMetaPageView = () => {
-          if (cancelled || readPrivacyConsent() !== 'all') return;
-          if (typeof window.fbq === 'function') { window.fbq('track', 'PageView'); return; }
-          attempts += 1;
-          if (attempts < 8) timers.push(window.setTimeout(sendMetaPageView, 250));
-        };
-        sendMetaPageView();
+    if (META_PIXEL_ID && typeof window !== 'undefined') {
+      const w = window as any;
+      if (!w.__agoMetaPixelInitialized) {
+        w.__agoMetaPixelInitialized = true;
+        if (!w.fbq) {
+          const n: any = function (...args: unknown[]) {
+            n.callMethod ? n.callMethod.apply(n, args) : n.queue.push(args);
+          };
+          n.push = n; n.loaded = true; n.version = '2.0'; n.queue = [];
+          w.fbq = n; w._fbq = n;
+          const t = document.createElement('script');
+          t.async = true;
+          t.src = 'https://connect.facebook.net/en_US/fbevents.js';
+          document.head.appendChild(t);
+        }
+        w.fbq('init', META_PIXEL_ID);
+        w.fbq('track', 'PageView');
+        firstMetaPageView.current = false;
+      } else if (!firstMetaPageView.current) {
+        w.fbq('track', 'PageView');
+      } else {
+        firstMetaPageView.current = false;
       }
     }
     return () => { cancelled = true; timers.forEach(window.clearTimeout); };
   }, [allowed, pathname]);
 
-  if (!allowed) return null;
-
-  return (
-    <>
-      {META_PIXEL_ID && (
-        <Script id="ago-meta-pixel" strategy="afterInteractive">{`
-          !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
-          fbq('init', '${META_PIXEL_ID}');
-          fbq('track', 'PageView');
-        `}</Script>
-      )}
-    </>
-  );
+  return null;
 }
