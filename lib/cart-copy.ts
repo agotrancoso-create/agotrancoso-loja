@@ -24,7 +24,7 @@ export const cartEnglish: Record<string, string> = {
 
   'Igreja do Quadrado (P)': 'Church of the Quadrado (Small)',
   'Igreja do Quadrado (M)': 'Church of the Quadrado (Medium)',
-  'Igreja do Quadrado (GG) — Luminária': 'Church of the Quadrado (Large) — Luminary',
+  'Igreja do Quadrado (GG) Luminária': 'Church of the Quadrado (Large) Luminary',
   'Igrejinha Luminária de Trancoso': 'Trancoso Church Luminary',
   'Casinha Luminária': 'Ceramic House Luminary',
   'Miniatura do Quadrado de Trancoso para Pendurar': 'Hanging Miniature of the Trancoso Quadrado',
